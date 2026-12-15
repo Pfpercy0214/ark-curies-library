@@ -15,3 +15,7 @@ Every claim should be registered only after a source record is available. Claims
 ## Authorized full conversion — first reviewed batch
 
 [Owner delegation](../history/ingestion/owner-delegation-2026-10-31.md) supersedes routine pilot/batch stamps for this assignment. [Batch 01](../history/ingestion/batches/batch-01.md) prepares I, II and XII on the unmerged review branch; [ledger](../history/ingestion/prepared-papers.json) records exact identities and reviews. Source-checked is not scientifically validated or merged. XXV is disciplined containment; cognition excluded.
+
+## Conditional exterior-field audit
+
+- [Radiation-response R1 reconstruction](../investigations/radiation-response/2026-12-15-r1-reconstruction/): conditional derivations for the declared scalar field equation and acceleration mapping. The package records the scope and evaluation status of each result; this index entry makes no empirical promotion. The earlier downloadable R1 artifact remains unavailable.

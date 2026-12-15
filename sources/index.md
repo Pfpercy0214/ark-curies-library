@@ -23,3 +23,7 @@ Paper V’s registered filename has an erroneous, non-authoritative `causal-frac
 ## Completed I–XXV review handoff
 
 [Final conversion report](../history/ingestion/final-conversion-report.md) and [paper catalog](../history/ingestion/paper-catalog.md): all 25 papers plus shared compilation matter, source-checked and import-prepared on the unmerged review branch.
+
+## Reconstruction provenance
+
+- [Radiation-response R1 reconstruction](../investigations/radiation-response/2026-12-15-r1-reconstruction/): consult the report for the source versions actually inspected and the distinction between the surviving session account and new calculations. This is a provenance link, not an additional external empirical source.

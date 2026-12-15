@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "checkpoint_id": "ARK-R1-reconstruction-2026-12-15",
+  "created_date": "2026-12-15",
+  "status": "R1 complete as a newly reconstructed conditional mathematical audit; empirical status unchanged.",
+  "provenance": "Original December 14 R1 executable artifacts were unavailable; this checkpoint refers only to the new December 15 package.",
+  "completed": {
+    "R0": "Previously completed baseline computational reproduction; not repeated in this reconstruction.",
+    "R1": {
+      "report": "REPORT.md",
+      "analytic_review": "ANALYTIC_REVIEW.md",
+      "primary_execution": "results/primary/execution.json",
+      "independent_execution": "independent_review/results/summary.json",
+      "cross_comparison": "results/cross_comparison/summary.json",
+      "code_review": "CODE_REVIEW.md",
+      "integrity_manifest": "SHA256SUMS",
+      "primary_grid_points": 324,
+      "primary_checks_passed": 55,
+      "independent_grid_points": 216,
+      "independent_checks_passed": 36,
+      "cross_comparison_checks_passed": 5
+    }
+  },
+  "scientific_constraints": [
+    "Appendix C / December 12 bare squared-field acceleration is the selected variant; Section 10 has an additional stiffness factor and requires a distinct audit.",
+    "A zero asymptotic field and a positive uniform stiffness floor exclude an exact nonzero Newtonian tail for a compact spherical source. The result is an O(r^-3) envelope, not an arbitrary local-slope claim.",
+    "Proportional stiffness can reproduce static Newtonian gravity after supplying the normalization. This does not predict G or identify a physical medium.",
+    "A nonzero field background permits positive asymptotic stiffness in that candidate, but it is unidentifiable from these static gravitational forces.",
+    "Changing the field background alone does not repair the multiplicative unsaturated square-root radiation response.",
+    "A radiation bath regularizes the far integral but leaves source-dominated r^-1 behavior and does not itself create a positive stiffness floor when theta tends to zero.",
+    "A spherical response ratio cannot be applied pointwise to a disk without solving the spatial equation.",
+    "Synthetic numerical agreement is not empirical confirmation; original historical run counts remain unverified."
+  ],
+  "next_ready_question": {
+    "id": "R2",
+    "mode": "bounded response-law and empirical-constraint audit",
+    "question": "What variation of an explicitly specified radiation response f(u) is permitted by independently characterized radiation environments and gravitational measurements?",
+    "required_first_steps": [
+      "Choose and freeze the exact force prescription, response function, radiation-free limit and reference normalization.",
+      "Record which parameters and environments are supplied independently, which are calibrated, and which remain unknown.",
+      "Derive the conditional spherical factor f_ref/f(u), and identify primary empirical sources capable of testing it.",
+      "Do not infer radiation or mass from the gravitational target to force agreement; do not return to galaxy fitting before necessary limits pass."
+    ],
+    "if_missing_inputs": "Record the specific underdetermination and a useful analytical/evidence result; do not invent a coupling or tune an unmeasured boundary."
+  },
+  "delivery": {
+    "repository": "Pfpercy0214/ark-curies-library",
+    "branch": "research/radiation-r1-reconstruction-20261215",
+    "package_path": "investigations/radiation-response/2026-12-15-r1-reconstruction",
+    "archive": "ARK_R1_Reconstruction_2026-12-15.zip",
+    "merge_status": "Intended as an unmerged review branch; the containing Git commit identifies this version."
+  },
+  "authority": "This is a research-state record, not permission for new publication, messages, merges or schedule changes."
+}

@@ -17,3 +17,7 @@ Each investigation requires: source paths, assumptions, test specification, exte
 ## Authorized full conversion — first reviewed batch
 
 [Owner delegation](../history/ingestion/owner-delegation-2026-10-31.md) supersedes routine pilot/batch stamps for this assignment. [Batch 01](../history/ingestion/batches/batch-01.md) prepares I, II and XII on the unmerged review branch; [ledger](../history/ingestion/prepared-papers.json) records exact identities and reviews. Source-checked is not scientifically validated or merged. XXV is disciplined containment; cognition excluded.
+
+## Radiation-response reconstruction
+
+- [R1 field, stiffness and boundary audit — reconstruction, 15 December 2026](radiation-response/2026-12-15-r1-reconstruction/): newly prepared conditional analysis after the original 14 December package could not be recovered. See its report for the equations, actual execution, review, limits and next test.

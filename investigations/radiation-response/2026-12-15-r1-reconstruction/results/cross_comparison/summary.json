@@ -1,0 +1,25 @@
+{
+  "executed_utc": "2026-12-15T12:48:51.762490+00:00",
+  "grid_comparisons": 216,
+  "maxima": {
+    "field_relative_difference": 1.3660947373317356e-15,
+    "kappa_relative_difference": 1.9324495477199744e-15,
+    "derivative_relative_difference": 8.85692571248852e-11,
+    "force_relative_difference": 8.856935151135373e-11
+  },
+  "thresholds": {
+    "field_and_kappa": 2e-10,
+    "derivative_and_force": 5e-06
+  },
+  "checks": {
+    "field_relative_difference": true,
+    "kappa_relative_difference": true,
+    "derivative_relative_difference": true,
+    "force_relative_difference": true,
+    "expected_grid_size": true
+  },
+  "all_passed": true,
+  "independent_grid_sha256": "2dd2e6bcd8f620ef2693dfee6d4df157ca12397f48e5fdcfe9c6ec3ea729a172",
+  "comparison_code_sha256": "4ceed906560c3e651a2be0266426c4af93206d7ed05fdd2c5c2dd8bfa0d574a2",
+  "interpretation": "Cross-implementation agreement for a shared synthetic model, not an empirical replication. The primary run is evaluated at the independent review's separate grid and parameters."
+}
