@@ -38,3 +38,7 @@ This is the **AI-maintained compiled layer**. The source shelf is under `raw/`; 
 ## Recent conditional investigations
 
 - [Radiation-response R1 reconstruction, 15 December 2026](../investigations/radiation-response/2026-12-15-r1-reconstruction/): field-to-acceleration mapping, stiffness and exterior boundary conditions; a reconstructed mathematical audit with its own execution and provenance record.
+
+## Preserved follow-up records
+
+- [Radiation-response R2A record export](../investigations/radiation-response/2026-12-17-r2a-record-export/): the conditional Mercury-screening record from 16 December 2026, exported on 17 December with its provenance and continuation checkpoint.

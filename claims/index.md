@@ -19,3 +19,7 @@ Every claim should be registered only after a source record is available. Claims
 ## Conditional exterior-field audit
 
 - [Radiation-response R1 reconstruction](../investigations/radiation-response/2026-12-15-r1-reconstruction/): conditional derivations for the declared scalar field equation and acceleration mapping. The package records the scope and evaluation status of each result; this index entry makes no empirical promotion. The earlier downloadable R1 artifact remains unavailable.
+
+## Preserved R2A screen
+
+- [R2A Mercury-screening record](../investigations/radiation-response/2026-12-17-r2a-record-export/SAVED_RECORD.md): preserves the original conditional scope, assumptions, review objections and next question. Exporting and checking its transcriptions does not promote its evidentiary status.

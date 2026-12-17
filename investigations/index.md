@@ -21,3 +21,7 @@ Each investigation requires: source paths, assumptions, test specification, exte
 ## Radiation-response reconstruction
 
 - [R1 field, stiffness and boundary audit — reconstruction, 15 December 2026](radiation-response/2026-12-15-r1-reconstruction/): newly prepared conditional analysis after the original 14 December package could not be recovered. See its report for the equations, actual execution, review, limits and next test.
+
+## Radiation-response saved records
+
+- [R2A Mercury screening — 16 December record, exported 17 December 2026](radiation-response/2026-12-17-r2a-record-export/): preserved text and exact compact-code transcriptions, with separate delivery-time execution receipts. The original ZIP was not recovered.

@@ -27,3 +27,7 @@ Paper V’s registered filename has an erroneous, non-authoritative `causal-frac
 ## Reconstruction provenance
 
 - [Radiation-response R1 reconstruction](../investigations/radiation-response/2026-12-15-r1-reconstruction/): consult the report for the source versions actually inspected and the distinction between the surviving session account and new calculations. This is a provenance link, not an additional external empirical source.
+
+## Preserved follow-up provenance
+
+- [R2A saved research record](../investigations/radiation-response/2026-12-17-r2a-record-export/SAVED_RECORD.md): retains its historical source citations and access statements. The 17 December export adds no new literature or observational verification; see the package provenance for recovered text and missing original files.

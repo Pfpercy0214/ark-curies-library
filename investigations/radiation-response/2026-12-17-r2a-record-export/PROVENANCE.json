@@ -1,0 +1,43 @@
+{
+  "record_kind": "export of a preserved Page, with new execution receipts",
+  "original_record_date": "2026-12-16",
+  "export_date": "2026-12-17",
+  "source_title": "ARK R2A \u2014 radiation response / Mercury screening (2026-12-16)",
+  "source_kind": "Private ChatGPT Page read in full; private access metadata excluded from public package",
+  "source_state": {
+    "created_at": "2026-12-17T01:19:37.906906Z",
+    "updated_at": "2026-12-17T01:19:39.780549Z",
+    "sequence": 0
+  },
+  "source_block_hashes": [
+    "f3255ff5fbf38e0a9ee9aaccc95cc4bd12b140447dcccd9eab31e0d7e0db3403",
+    "a3987f6924b50f453d3a7f35abd96e7891f24b7e14dba93978a1d07e027a7d03",
+    "40611f38690bc2a6edff36f402b5466028d8a2081a15913aac7004bf2adee16d",
+    "9bde39f06dfb72758ff3b92b8029a3bf1ea7318ebeacc97b9b875c149f6c99e0",
+    "7aa95fdc56fc7f36c14579f868643df5cd66056b4dd88f2657fc15fa4789def8",
+    "1ed1124e5edf14426536200e8b471633aa514d7f885e5965664355d9259375d5",
+    "296d8e44b0d0d3c04d0490a3011b3e0534aca426d3af024de4b492137733940a",
+    "2890f31977e82c8b4d717c8a0c69c992f539f3d43f82e9835d7a7dd70940c984",
+    "b145fcd15974a9561cb4240f5e267b3baeb31a9bca11c247082e0ed7d0f5bd4d",
+    "a7695538b1bce5cc298b672e1a0eb5f8d997b2bf23efb2ef97cf5154948d49fc",
+    "fc59df7d1892313aa16066fa2c65b51381ca9ab16bc7e0a2c677172ecbf6b3fe",
+    "2f859db2304c1b02311be9aaf23381e53fee0741a457b14e10e030966d1d4484",
+    "ef899520873e0acd56b8de953781fbb2a0d42f9818afc45d2f6cc896eda0fb69",
+    "44bebfb0f568122d07827cc8c0fda6197410e3ada309a59c6e04f408b2f6420f",
+    "02fe080f2aaf0b2637503048d6847decb832248da411bbed1622f9394f1f0b3b",
+    "f45a644a496b9dd7206e5c3716def302b5d5c422dac2f14b14eeaba92e8670bc",
+    "f17acd88cc698a6dd56c51887e5c51afb4880f54ab29be21e6580145d95e989d",
+    "5a538a7d0c4f69ba19c9f6e01b4b9814e3562a98629f244086c966d7b806fe9b",
+    "c8721889c44166bbd4e63a89ff93ce0e2563573f66633130f9826aef3d292432",
+    "2b6a486df4d47dfde2df8ef04ef33dd8c83ada9c6d2d3edb345e91a36e3a3b01"
+  ],
+  "original_file_status": "The original byte-identical ZIP and original frozen code/results files were not available; original hashes and calculations are preserved as reported in SAVED_RECORD.md.",
+  "new_execution_scope": "Exact extraction and re-execution of the two compact Python transcriptions in the saved record; not a recovered copy of the original file bytes.",
+  "source_research_revalidation": "No new primary literature or observational data were ingested during this delivery task.",
+  "prior_r1_commit": "8c3d864d269d73cc82c6999e46643254223089bf",
+  "exported_markdown_sha256": "9a51fb5316bec3486b7dc1c2a9b15621908f619925efdd267ef1a144f6228fd4",
+  "extracted_code_hashes": {
+    "primary_transcription.py": "4cb81175b0af920c02a91e7045c3d3b4e9dae5e52ec6295b89bb6b14c11e4313",
+    "review_transcription.py": "c4e523c07bad820dd9780f083dafdf0d685d629c0f37bbf7f4b3a3d73e65e5f0"
+  }
+}
