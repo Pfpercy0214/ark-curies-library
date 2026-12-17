@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "updated_date": "2026-12-17",
+  "active_run": null,
+  "accepted_checkpoint_revision": 1,
+  "last_completed_research": "R2A",
+  "last_verified_research_delivery": {
+    "kind": "saved_record_export_and_transcription_rerun",
+    "date": "2026-12-17",
+    "commit": "36e07f71b4d3a9a7a92ecd82d39949231b14e7f2",
+    "path": "../radiation-response/2026-12-17-r2a-record-export/"
+  },
+  "unattended_github_write_verified": false,
+  "note": "No research run was started by the folder setup. A future run must check its own tools and access; prior interactive delivery does not establish unattended write access."
+}

@@ -4,6 +4,10 @@ The library does not conduct research in isolation. Add source cards for primary
 
 Start from `templates/source-card.md`. Do not fabricate references, or copy full copyrighted journal articles into this directory without permission.
 
+## Automated-session provenance
+
+- [Automated research area](../investigations/automated-research/README.md): future dated sessions keep their primary-source notes, input versions and execution records alongside the work; earlier R1/R2A records remain linked in place.
+
 | Source ID | Citation | Type | DOI/URL | Verified/accessed | Claims supported or challenged |
 | --- | --- | --- | --- | --- | --- |
 | — | No external sources ingested yet | — | — | — | — |

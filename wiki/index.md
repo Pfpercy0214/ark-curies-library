@@ -19,6 +19,7 @@ This is the **AI-maintained compiled layer**. The source shelf is under `raw/`; 
 - [Claims](../claims/index.md) — what is stated, known, inferred or disputed
 - [Independent empirical sources](../sources/index.md)
 - [Open and negative investigations](../investigations/index.md)
+- [Automated research sessions and current checkpoint](../investigations/automated-research/README.md)
 - [Historical chronology](../history/chronology.md)
 
 ## Unprocessed shelf

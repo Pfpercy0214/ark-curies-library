@@ -10,6 +10,10 @@ This is a **question ledger**, not a finding ledger. Research must compare again
 
 Each investigation requires: source paths, assumptions, test specification, external measurements, outcomes, alternatives, limitations, next falsifier, and an independent review note.
 
+## Automated research
+
+- [Scheduled ARK investigations](automated-research/README.md): current checkpoint, dated experiments, separate reviews and verified delivery records; includes links to the preserved R1 and R2A packages.
+
 ## Archival conversion work
 
 - [Paper I pilot](conversions/paper-001/README.md): SOURCE_CHECKED / NEEDS_REVIEW. Inventory complete with explicit VI/XI numbering ambiguities; only Paper I converted. No archive intake or scientific assessment performed.
