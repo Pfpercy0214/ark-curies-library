@@ -1,7 +1,14 @@
 {
   "schema_version": 1,
-  "updated_date": "2026-12-17",
-  "active_run": null,
+  "updated_date": "2026-12-18",
+  "active_run": {
+    "run_key": "2026-12-18-r2b",
+    "scheduled_occurrence": "2026-12-18T19:00:00-06:00",
+    "start_utc": "2026-12-19T01:26:37Z",
+    "stage": "started",
+    "source_checkpoint_revision": 1,
+    "source_commit": "7b04a5d3edd8fb343313330e8131113ff955ef9f"
+  },
   "accepted_checkpoint_revision": 1,
   "last_completed_research": "R2A",
   "last_verified_research_delivery": {
@@ -11,5 +18,5 @@
     "path": "../radiation-response/2026-12-17-r2a-record-export/"
   },
   "unattended_github_write_verified": false,
-  "note": "No research run was started by the folder setup. A future run must check its own tools and access; prior interactive delivery does not establish unattended write access."
+  "note": "Scheduled write access test; no scientific progress asserted."
 }
