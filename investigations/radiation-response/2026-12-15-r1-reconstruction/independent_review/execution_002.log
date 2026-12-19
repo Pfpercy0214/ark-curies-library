@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/4ffb6149d601/r1_rebuild/independent_review/verify_mpmath.py", line 356, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/workspace/scratch/4ffb6149d601/r1_rebuild/independent_review/verify_mpmath.py", line 192, in main
+    observed = evaluate_numeric(case, mass, radius)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4ffb6149d601/r1_rebuild/independent_review/verify_mpmath.py", line 134, in evaluate_numeric
+    x = solve_field_magnitude(case, mass, radius)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4ffb6149d601/r1_rebuild/independent_review/verify_mpmath.py", line 119, in solve_field_magnitude
+    candidate = x - residual / intrinsic_stiffness(case, x)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4ffb6149d601/r1_rebuild/independent_review/verify_mpmath.py", line 58, in intrinsic_stiffness
+    return x ** num(case["p"])
+           ~~^^~~~~~~~~~~~~~~~
+  File "<string>", line 9, in __pow__
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/mpmath/libmp/libelefun.py", line 333, in mpf_pow
+    return mpf_div(fone, mpf_sqrt(s, prec+10,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/mpmath/libmp/libmpf.py", line 960, in mpf_div
+    raise ZeroDivisionError
+ZeroDivisionError

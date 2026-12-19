@@ -4,6 +4,10 @@ The library does not conduct research in isolation. Add source cards for primary
 
 Start from `templates/source-card.md`. Do not fabricate references, or copy full copyrighted journal articles into this directory without permission.
 
+## Automated-session provenance
+
+- [Automated research area](../investigations/automated-research/README.md): future dated sessions keep their primary-source notes, input versions and execution records alongside the work; earlier R1/R2A records remain linked in place.
+
 | Source ID | Citation | Type | DOI/URL | Verified/accessed | Claims supported or challenged |
 | --- | --- | --- | --- | --- | --- |
 | — | No external sources ingested yet | — | — | — | — |
@@ -23,3 +27,11 @@ Paper V’s registered filename has an erroneous, non-authoritative `causal-frac
 ## Completed I–XXV review handoff
 
 [Final conversion report](../history/ingestion/final-conversion-report.md) and [paper catalog](../history/ingestion/paper-catalog.md): all 25 papers plus shared compilation matter, source-checked and import-prepared on the unmerged review branch.
+
+## Reconstruction provenance
+
+- [Radiation-response R1 reconstruction](../investigations/radiation-response/2026-12-15-r1-reconstruction/): consult the report for the source versions actually inspected and the distinction between the surviving session account and new calculations. This is a provenance link, not an additional external empirical source.
+
+## Preserved follow-up provenance
+
+- [R2A saved research record](../investigations/radiation-response/2026-12-17-r2a-record-export/SAVED_RECORD.md): retains its historical source citations and access statements. The 17 December export adds no new literature or observational verification; see the package provenance for recovered text and missing original files.

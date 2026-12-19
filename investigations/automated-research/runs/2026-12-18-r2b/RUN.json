@@ -1,0 +1,24 @@
+{
+  "run_key": "2026-12-18-r2b",
+  "scheduled_occurrence": "2026-12-18T19:00:00-06:00",
+  "actual_start_utc": "2026-12-19T01:26:36.074870Z",
+  "source_checkpoint_revision": 1,
+  "observed_parent_commit": "c266604ecb59febeacab5a4c0b36f9f27996d942",
+  "source_commit": "7b04a5d3edd8fb343313330e8131113ff955ef9f",
+  "scientific_status": "conditional_derivation_complete_empirical_bound_underdetermined",
+  "execution": "JavaScript IEEE-754 numeric arithmetic executed in separate primary and review calls; reproduced during package assembly",
+  "primary_checks": 7,
+  "review": "same assistant distinct challenge pass; 3 multipoles",
+  "start_write_verified": true,
+  "publication_state": "submitted",
+  "end_time_note": "Exact completion time not recorded in frozen file; containing commit records publication time.",
+  "limitations": [
+    "no real apparatus simulation",
+    "no fitted or independently determined response scale",
+    "no verified uniform radiation exposure",
+    "no raw ephemeris refit",
+    "no new galaxy fit"
+  ],
+  "next": "R3 controlled differential radiative enclosure boundary problem",
+  "trial_complete": true
+}

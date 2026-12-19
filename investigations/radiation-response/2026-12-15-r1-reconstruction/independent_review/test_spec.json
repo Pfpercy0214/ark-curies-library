@@ -1,0 +1,53 @@
+{
+  "title": "Independent numerical verification of reconstructed ARK R1",
+  "record_type": "new reconstruction, not recovered December 14 output",
+  "prepared_date": "2026-12-15",
+  "mode": "conditional mathematical and computational verification",
+  "dimensionless_conventions": {"alpha": "4*pi", "c": "1", "G_reference": "1"},
+  "boundary_convention": "x=-theta >= 0; x(infinity)=b except free-streaming radiation, which uses x(R_outer)=b",
+  "method": "Numerically integrate stiffness; invert its integral with safeguarded Newton iteration; differentiate the resulting field by a symmetric five-point stencil; evaluate flux and force independently of the closed-form comparison functions.",
+  "arithmetic_decimal_digits": 70,
+  "finite_difference_relative_step": "1e-6",
+  "root_relative_residual_tolerance": "1e-52",
+  "root_max_iterations": 128,
+  "mass_grid": ["0.125", "1", "8"],
+  "radius_grid": ["0.5", "1", "3", "10", "30", "100"],
+  "cases": [
+    {"id": "constant_zero", "kind": "constant", "b": "0"},
+    {"id": "constant_background", "kind": "constant", "b": "0.5"},
+    {"id": "proportional_zero", "kind": "proportional", "b": "0"},
+    {"id": "proportional_background", "kind": "proportional", "b": "0.5"},
+    {"id": "additive_zero", "kind": "additive", "b": "0"},
+    {"id": "additive_background", "kind": "additive", "b": "0.5"},
+    {"id": "power_minus_half", "kind": "power", "p": "-0.5", "b": "0"},
+    {"id": "power_two", "kind": "power", "p": "2", "b": "0"},
+    {"id": "radiation_stream_zero", "kind": "radiation", "a": "4", "u_background": "0", "R_outer": "100000", "b": "0"},
+    {"id": "radiation_stream_background", "kind": "radiation", "a": "4", "u_background": "0", "R_outer": "100000", "b": "0.5"},
+    {"id": "radiation_bath_zero", "kind": "radiation", "a": "4", "u_background": "0.25", "b": "0"},
+    {"id": "radiation_bath_background", "kind": "radiation", "a": "4", "u_background": "0.25", "b": "0.5"}
+  ],
+  "grid_evaluations": 216,
+  "acceptance_tolerances": {
+    "grid_relative_field_error": "1e-36",
+    "grid_relative_flux_error": "5e-20",
+    "grid_relative_acceleration_error": "5e-20",
+    "exact_scaling_exponent_error": "5e-20",
+    "background_force_invariance_relative_error": "5e-20",
+    "positive_floor_bound_roundoff_allowance": "5e-20",
+    "asymptotic_exponent_error": "1e-6",
+    "asymptotic_coefficient_relative_error": "1e-6"
+  },
+  "additional_checks": {
+    "exact_power_scaling": "constant_zero, proportional_zero, proportional_background, power_minus_half, power_two, radiation_stream_zero, radiation_stream_background",
+    "asymptotic_radii": ["1e7", "1e9"],
+    "asymptotic_cases": ["constant_background", "additive_zero", "additive_background", "radiation_bath_zero", "radiation_bath_background"],
+    "streaming_outer_cutoffs": ["1e3", "1e6", "1e12"],
+    "background_force_pairs": [["proportional_zero", "proportional_background"], ["radiation_stream_zero", "radiation_stream_background"], ["radiation_bath_zero", "radiation_bath_background"]]
+  },
+  "limitations": [
+    "Synthetic dimensionless cases only; no observational dataset or measured medium parameters.",
+    "The comparison laws and tested equations share the stated mathematical assumptions; this is an independent implementation check, not independent empirical replication.",
+    "Finite sampled radii support numerical checks; general asymptotic statements require the analytical proof.",
+    "The original December 14 code and output are unavailable; none of its reported counts or metrics is certified by this run."
+  ]
+}

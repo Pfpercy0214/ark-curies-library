@@ -1,0 +1,263 @@
+{
+  "record_type": "new reconstruction, not recovered December 14 output",
+  "started_utc": "2026-12-15T12:47:07.677049+00:00",
+  "finished_utc": "2026-12-15T12:47:10.067004+00:00",
+  "elapsed_seconds": 2.389952636000089,
+  "python": "3.12.16",
+  "mpmath": "1.3.0",
+  "arithmetic_decimal_digits": 70,
+  "specification_sha256": "168f58d24582486cfb9f1e8600bb684c556fa0e79f1eae8e201857e0a1ac49a3",
+  "code_sha256": "5a97ab146eb15c160fd60f014e024c786103872c4c858e8b9dd90427633a6725",
+  "grid_evaluations": 216,
+  "check_count": 36,
+  "passed_check_count": 36,
+  "all_passed": true,
+  "maximum_relative_errors": {
+    "field": "5.8313221250728246733155410343659728543774577407674e-52",
+    "flux": "1.2000000000080000000000420000026069561790984334279e-23",
+    "acceleration": "1.2000000000080000000000420000026069561790984334279e-23"
+  },
+  "solver_statistics": {
+    "field_solutions": 1143,
+    "root_iterations": 8997,
+    "max_root_iterations": 120,
+    "max_scaled_root_residual": "7.2704887697488479525674853757691248501455452304492e-53"
+  },
+  "checks": [
+    {
+      "name": "grid_count",
+      "passed": true,
+      "observed": 216
+    },
+    {
+      "name": "grid_field_agreement",
+      "passed": true,
+      "observed": "5.8313221250728246733155410343659728543774577407674e-52",
+      "tolerance": "1.0e-36"
+    },
+    {
+      "name": "grid_flux_agreement",
+      "passed": true,
+      "observed": "1.2000000000080000000000420000026069561790984334279e-23",
+      "tolerance": "5.0e-20"
+    },
+    {
+      "name": "grid_acceleration_agreement",
+      "passed": true,
+      "observed": "1.2000000000080000000000420000026069561790984334279e-23",
+      "tolerance": "5.0e-20"
+    },
+    {
+      "name": "attractive_positive_stiffness_branch",
+      "passed": true,
+      "observed": "theta<0, theta'>0, g_r<0, kappa>0 at every grid point"
+    },
+    {
+      "name": "constant_zero_mass_scaling",
+      "passed": true,
+      "observed": "-3.6291539476305932484029546470161914340263312029662e-67",
+      "tolerance": "5.0e-20"
+    },
+    {
+      "name": "constant_zero_radius_scaling",
+      "passed": true,
+      "observed": "7.8656541797199364418700109066336452871994784083293e-66",
+      "tolerance": "5.0e-20"
+    },
+    {
+      "name": "proportional_zero_mass_scaling",
+      "passed": true,
+      "observed": "3.9216190052952812821590281498555992153192712057156e-48",
+      "tolerance": "5.0e-20"
+    },
+    {
+      "name": "proportional_zero_radius_scaling",
+      "passed": true,
+      "observed": "1.4913988768634694265147475652397756198256797417973e-63",
+      "tolerance": "5.0e-20"
+    },
+    {
+      "name": "proportional_background_mass_scaling",
+      "passed": true,
+      "observed": "1.5029896492999349928913186195255736240359557978359e-25",
+      "tolerance": "5.0e-20"
+    },
+    {
+      "name": "proportional_background_radius_scaling",
+      "passed": true,
+      "observed": "3.5746751257785974661360141356215127550780827212517e-25",
+      "tolerance": "5.0e-20"
+    },
+    {
+      "name": "power_minus_half_mass_scaling",
+      "passed": true,
+      "observed": "2.3059840051205779896305839125582917055646628909101e-48",
+      "tolerance": "5.0e-20"
+    },
+    {
+      "name": "power_minus_half_radius_scaling",
+      "passed": true,
+      "observed": "-3.8169325090091439560556237446320406843905641698909e-66",
+      "tolerance": "5.0e-20"
+    },
+    {
+      "name": "power_two_mass_scaling",
+      "passed": true,
+      "observed": "0.0",
+      "tolerance": "5.0e-20"
+    },
+    {
+      "name": "power_two_radius_scaling",
+      "passed": true,
+      "observed": "2.1357256207009147398152206759052338365859570590413e-53",
+      "tolerance": "5.0e-20"
+    },
+    {
+      "name": "radiation_stream_zero_mass_scaling",
+      "passed": true,
+      "observed": "0.0",
+      "tolerance": "5.0e-20"
+    },
+    {
+      "name": "radiation_stream_zero_radius_scaling",
+      "passed": true,
+      "observed": "-8.2346688289860355838862328865387957610803125165677e-27",
+      "tolerance": "5.0e-20"
+    },
+    {
+      "name": "radiation_stream_background_mass_scaling",
+      "passed": true,
+      "observed": "2.137717666505660981962077347811001142760615846928e-27",
+      "tolerance": "5.0e-20"
+    },
+    {
+      "name": "radiation_stream_background_radius_scaling",
+      "passed": true,
+      "observed": "-7.8332150059052907716684506650503279825615880602241e-27",
+      "tolerance": "5.0e-20"
+    },
+    {
+      "name": "proportional_background_force_independent_of_theta_background",
+      "passed": true,
+      "observed": "1.9919389172945697762907612868534465662339826276821e-24",
+      "tolerance": "5.0e-20"
+    },
+    {
+      "name": "radiation_stream_background_force_independent_of_theta_background",
+      "passed": true,
+      "observed": "2.0726581718642801958554607774757172380564778370693e-26",
+      "tolerance": "5.0e-20"
+    },
+    {
+      "name": "radiation_bath_background_force_independent_of_theta_background",
+      "passed": true,
+      "observed": "1.9462772689295802376611533263118600316945726829145e-24",
+      "tolerance": "5.0e-20"
+    },
+    {
+      "name": "positive_floor_zero_background_bound",
+      "passed": true,
+      "observed": "0.999999999999999999999995999999999979999999999916",
+      "tolerance": "5.0e-20",
+      "note": "For these kappa>=1 cases, |g| <= M^2/r^3."
+    },
+    {
+      "name": "constant_background_asymptotic_power",
+      "passed": true,
+      "observed": "0.000000042995149365911985445490024434057068336588556896183",
+      "tolerance": "0.000001"
+    },
+    {
+      "name": "constant_background_asymptotic_coefficient",
+      "passed": true,
+      "observed": "0.0000000019999999999999959999999919799999999599159999998372",
+      "tolerance": "0.000001"
+    },
+    {
+      "name": "additive_zero_asymptotic_power",
+      "passed": true,
+      "observed": "-0.000000032246362295840842581784673773968494946364004557457",
+      "tolerance": "0.000001"
+    },
+    {
+      "name": "additive_zero_asymptotic_coefficient",
+      "passed": true,
+      "observed": "0.0000000014999999975000040043749860121250499245213308827264",
+      "tolerance": "0.000001"
+    },
+    {
+      "name": "additive_background_asymptotic_power",
+      "passed": true,
+      "observed": "0.000000019108955059293699199938960669203517151175326913577",
+      "tolerance": "0.000001"
+    },
+    {
+      "name": "additive_background_asymptotic_coefficient",
+      "passed": true,
+      "observed": "0.00000000088888888829629229673525375194939796670642703929849",
+      "tolerance": "0.000001"
+    },
+    {
+      "name": "radiation_bath_zero_asymptotic_power",
+      "passed": true,
+      "observed": "-0.000000000000017370042098201070356406116226210763808300629365137",
+      "tolerance": "0.000001"
+    },
+    {
+      "name": "radiation_bath_zero_asymptotic_coefficient",
+      "passed": true,
+      "observed": "8.0000019687499999123787785000311593769073859426467e-18",
+      "tolerance": "0.000001"
+    },
+    {
+      "name": "radiation_bath_background_asymptotic_power",
+      "passed": true,
+      "observed": "-0.000000000000017370042098201068980564914725911912410980514867849",
+      "tolerance": "0.000001"
+    },
+    {
+      "name": "radiation_bath_background_asymptotic_coefficient",
+      "passed": true,
+      "observed": "8.0000039999999359240015675200408379716862678181088e-18",
+      "tolerance": "0.000001"
+    },
+    {
+      "name": "streaming_field_grows_with_outer_cutoff",
+      "passed": true,
+      "observed": [
+        {
+          "outer_radius": "1e3",
+          "theta_squared": "6.9077552789821370520539743640530926228033044658863"
+        },
+        {
+          "outer_radius": "1e6",
+          "theta_squared": "13.815510557964274104107948728106185245606608931773"
+        },
+        {
+          "outer_radius": "1e12",
+          "theta_squared": "27.631021115928548208215897456212370491213217863545"
+        }
+      ],
+      "note": "A finite-cutoff sequence is a diagnostic; the logarithmic divergence follows from the analytic integral."
+    },
+    {
+      "name": "radiation_bath_zero_theta_does_not_create_stiffness_floor",
+      "passed": true,
+      "observed": "0.000031622776601683793530807446122219139730019506636037",
+      "tolerance": "1e-3",
+      "note": "kappa continues toward zero with zero theta at infinity."
+    },
+    {
+      "name": "radiation_bath_nonzero_theta_has_positive_asymptotic_stiffness",
+      "passed": true,
+      "observed": "0.25000000199999999400000007466666599733334043306658",
+      "tolerance": "relative 1e-6 about 0.25"
+    }
+  ],
+  "limitations": [
+    "Synthetic dimensionless cases only; no observational dataset or measured medium parameters.",
+    "The comparison laws and tested equations share the stated mathematical assumptions; this is an independent implementation check, not independent empirical replication.",
+    "Finite sampled radii support numerical checks; general asymptotic statements require the analytical proof.",
+    "The original December 14 code and output are unavailable; none of its reported counts or metrics is certified by this run."
+  ]
+}

@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/4ffb6149d601/r1_rebuild/independent_review/verify_mpmath.py", line 356, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/workspace/scratch/4ffb6149d601/r1_rebuild/independent_review/verify_mpmath.py", line 192, in main
+    observed = evaluate_numeric(case, mass, radius)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4ffb6149d601/r1_rebuild/independent_review/verify_mpmath.py", line 134, in evaluate_numeric
+    x = solve_field_magnitude(case, mass, radius)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4ffb6149d601/r1_rebuild/independent_review/verify_mpmath.py", line 123, in solve_field_magnitude
+    raise RuntimeError(f"Root did not converge: {case['id']}, M={mass}, r={radius}")
+RuntimeError: Root did not converge: constant_zero, M=1.0, r=0.5

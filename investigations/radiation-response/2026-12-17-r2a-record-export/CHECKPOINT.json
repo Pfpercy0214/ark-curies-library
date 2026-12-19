@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "checkpoint_id": "ARK-R2A-record-export-2026-12-17",
+  "original_research_date": "2026-12-16",
+  "export_date": "2026-12-17",
+  "status": "R2A complete as a preserved conditional calculation and distinct review; code transcriptions re-executed successfully for export.",
+  "parent_R1": "https://github.com/Pfpercy0214/ark-curies-library/blob/8c3d864d269d73cc82c6999e46643254223089bf/investigations/radiation-response/2026-12-15-r1-reconstruction/CHECKPOINT.json",
+  "preserved_record": "SAVED_RECORD.md",
+  "provenance": "PROVENANCE.json",
+  "fresh_execution": "results/execution_receipts.json",
+  "results": "results/reexecuted_values.json",
+  "scientific_scope": [
+    "Appendix C / December12 bare squared-field force mapping.",
+    "Candidate f(u)=sqrt(1+u/u_star) with positive u_star; this regularizes low density but does not saturate at high density.",
+    "At fixed independent radiation field, g=-GM/r^2/sqrt(1+D/(U*r^2)), U=u_star+u_b.",
+    "Weak-branch apsidal shift -pi*D/(U*p^2) per orbit.",
+    "A chosen 10 mas/Julian-century screening allowance implies U approximately >=8.89e5 J/m^3; this is not a formal confidence bound.",
+    "Only U is constrained. A common coupling and ordinary background are assumptions in cross-environment interpretation.",
+    "No ephemeris refit, covariance estimate, relativistic completion, exact perturbed-orbit integration or strong-branch exclusion was performed.",
+    "Five primary assertions and two decimal comparisons are related numerical checks, not seven independent observations."
+  ],
+  "next_ready_question": {
+    "id": "R2B",
+    "question": "Can a generic monotone high-density-saturating radiation response satisfy both within-environment shape constraints and inter-environment absolute normalization constraints?",
+    "gate": [
+      "Specify any new response and independently defensible scale before fitting.",
+      "A locally flat plateau can hide solar radial variation but does not automatically eliminate cross-environment normalization offsets.",
+      "Do not independently recalibrate each environment in a way that removes the predicted contrast.",
+      "Use primary measurement sources and a controlled differential or absolute comparison; record missing inputs as underdetermined."
+    ]
+  },
+  "trial_continuity": "This Dec17 export is delivery repair, not another scheduled research session. Preserve the existing final planned Dec18 synthesis; no trial extension is authorized by this file.",
+  "authority": "Research-state record only; not permission for new publication, messages or merges.",
+  "delivery_note": "Published as an additional commit on the existing unmerged research review branch at the owner's request. The containing Git commit identifies this export version."
+}
