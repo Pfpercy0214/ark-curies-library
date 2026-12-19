@@ -1,0 +1,29 @@
+{
+  "results": {
+    "u_cold": 1.9368277120086857e-13,
+    "u_warm": 0.000006128243932527482,
+    "u_mercury_apo": 0.00002083994308819468,
+    "u_mercury_peri": 0.00004800535752061294,
+    "f_cold": 1.000000012502724,
+    "f_warm": 1.1111111111111112,
+    "homogeneous_warm_over_cold": 0.9000000112524515,
+    "homogeneous_contrast_ppm": -99999.98874754846,
+    "mercury_f_apo": 1.1111111111111112,
+    "mercury_f_peri": 1.1111111111111112,
+    "mercury_force_ratio_normalized": 1,
+    "mercury_extra_precession_mas_cy": 0,
+    "embedded_sphere_l1": 1.0344827546067354,
+    "embedded_sphere_l2": 1.04166666178279,
+    "observed_warm1_over_cold_ppm": -21.874854854386783,
+    "observed_warm2_over_cold_ppm": 23.073477038115797
+  },
+  "checks": {
+    "radiation_free": true,
+    "monotone": true,
+    "exact_plateau": true,
+    "ten_percent": true,
+    "homogeneous_screen_failure": true,
+    "embedded_is_not_uniform": true,
+    "zero_contrast_control": true
+  }
+}

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "revision": 1,
+  "revision": 2,
   "checkpoint_id": "ARK-automated-research-2026-12-17",
-  "updated_date": "2026-12-17",
-  "record_type": "continuity_and_organization_setup",
-  "accepted_research_through": "R2A",
+  "updated_date": "2026-12-18",
+  "record_type": "reviewed_conditional_R2B",
+  "accepted_research_through": "R2B",
   "accepted_does_not_mean": "Empirical validation of ARK or acceptance of a proposed mechanism.",
-  "source_branch_head": "36e07f71b4d3a9a7a92ecd82d39949231b14e7f2",
+  "source_branch_head": "c266604ecb59febeacab5a4c0b36f9f27996d942",
   "repository": "Pfpercy0214/ark-curies-library",
   "publication": {
     "owner_authorization_date": "2026-12-17",
@@ -47,6 +47,14 @@
       "pinned_commit": "36e07f71b4d3a9a7a92ecd82d39949231b14e7f2",
       "archive_sha256": "fb7641478c656484d75636530848ebc10f3f37d8b1b0dcf92b27e0a102604816",
       "limitation": "Preserved text and exact compact-code transcriptions with a new rerun; the original frozen archive was not recovered."
+    },
+    {
+      "id": "R2B",
+      "research_date": "2026-12-18",
+      "status": "conditional_derivation_complete_empirical_bound_underdetermined",
+      "record": "runs/2026-12-18-r2b/README.md",
+      "summary": "Plateau can hide local shape deviations; uniform normalization contrast remains; ideal spherical inclusion transfers multipole l by (2l+1)fw/(l fc+(l+1)fw). Cryogenic G measurement not uniform bath.",
+      "limitation": "Synthetic B and s; no independently calibrated response or actual exposure geometry, no fit or empirical bound."
     }
   ],
   "carry_forward": [
@@ -59,29 +67,34 @@
     "A chosen 10 mas/Julian-century sensitivity allowance gave U approximately >=8.89e5 J/m^3 and perihelion suppression approximately <=2.70e-11. This is not a statistical confidence bound; only U is constrained.",
     "R2A did not perform an ephemeris refit, covariance analysis, relativistic completion, exact perturbed-orbit integration or strong-branch exclusion.",
     "The unsaturated square-root radiation response failed as a universal law under its stated assumptions; the infrared cross-galaxy comparison was unfavorable, the small bolometric comparison inconclusive, and resolved-light results sample-sensitive.",
-    "M33's vertical radiation geometry is not fixed by in-plane data. Static curves do not determine relaxation times. Directional overlap requires an additional explicit response law."
+    "M33's vertical radiation geometry is not fixed by in-plane data. Static curves do not determine relaxation times. Directional overlap requires an additional explicit response law.",
+    "R2B: static negative-branch transformation div(f grad F)=alpha rho/A, g=-c^2 grad F; homogeneous bracketing theorem conditional; actual nonuniform apparatus needs boundary solution."
   ],
   "next_ready_question": {
-    "id": "R2B",
+    "id": "R3",
     "status": "ready_not_started",
-    "question": "Can a generic monotone high-density-saturating radiation response satisfy both within-environment force-shape constraints and inter-environment absolute normalization constraints?",
+    "question": "Can a same-apparatus differential radiation enclosure test distinguish a fixed scalar f(u) from null after solving the actual field and torque geometry?",
     "gates": [
-      "Freeze the exact force law, response, radiation-free limit, reference normalization and independently defensible scale before fitting.",
-      "Distinguish a locally flat plateau from an absolute normalization offset between environments.",
-      "Do not recalibrate each environment independently in a way that removes the predicted contrast.",
-      "Use primary measurement sources and a controlled differential or absolute comparison; retain target exposure and calibration history.",
-      "Record missing coupling physics or independent inputs as underdetermined instead of tuning them."
+      "independently measured radiation exposure and calibrated fixed source mass geometry",
+      "freeze response law and amplitude/scale or explicitly report sensitivity only",
+      "solve piecewise spatial field and integrate torque before data comparison",
+      "predeclare thermal, pressure, optical, geometry and mass-energy controls; no separate normalization"
     ]
   },
   "trial": {
     "timezone": "America/Chicago",
-    "planned_dates": ["2026-12-14", "2026-12-16", "2026-12-18"],
+    "planned_dates": [
+      "2026-12-14",
+      "2026-12-16",
+      "2026-12-18"
+    ],
     "local_time": "19:00",
     "timing": "approximately; existing flexible schedule",
     "last_planned_session": "2026-12-18",
     "final_session_action": "Synthesize completed R0, reconstructed R1, R2A and any new work; leave one ready experiment.",
     "automatic_extension_authorized": false,
-    "setup_is_additional_research_session": false
+    "setup_is_additional_research_session": false,
+    "status": "completed_no_extension"
   },
   "state_rules": {
     "accepted_state": "This GitHub checkpoint and valid later reviewed records are authoritative for continuation; do not roll back to the older R0-only Library checkpoint.",
