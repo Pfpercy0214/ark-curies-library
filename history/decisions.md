@@ -8,3 +8,7 @@
 | D-004 | 2026-10-31 | External empirical verification required for claims beyond mathematical consistency | AI-to-AI agreement cannot validate physical law | Review after initial investigations |
 | D-005 | 2026-10-31 | Build linked Markdown wiki with durable indexes and sessions | Support incremental knowledge accumulation across agents | Corpus outgrows index-based navigation |
 | D-006 | 2026-10-31 | No automatic promotion of ARK-specific claims to established scientific law | Guard against confirmation loops | Independent experimental discriminant passes |
+
+## 23 December 2026 · Interpreting galaxy cutoffs
+
+[Retain the numerical boundary effect as a diagnostic](../investigations/galaxy-boundaries/2026-12-23/README.md). Require an independently defined physical interface and controls for coverage before attributing the response to restricted transport.

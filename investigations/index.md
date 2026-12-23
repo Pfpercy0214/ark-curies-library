@@ -1,5 +1,7 @@
 # Investigation queue
 
+[Galaxy modeling, 23 December 2026](galaxy-boundaries/2026-12-23/README.md) · Does the reconstruction respond to a physical interface or to the last radius sampled? Includes the V9.4 and V9.5 checks, code and results.
+
 This is a **question ledger**, not a finding ledger. Research must compare against external physics and measurements and preserve null or contrary outcomes.
 
 1. **Neutron decay:** map historically asserted equations and assumptions to measurable weak-decay observables; identify what is independently predicted and what is supplied as input. Start only after the relevant paper is actually imported.

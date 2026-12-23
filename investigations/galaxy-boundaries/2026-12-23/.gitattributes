@@ -1,0 +1,5 @@
+replay/** -text
+*.zip binary
+*.md text eol=lf
+*.py text eol=lf
+SHA256SUMS text eol=lf

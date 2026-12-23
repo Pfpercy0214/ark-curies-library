@@ -1,5 +1,7 @@
 # Empirical and external research sources
 
+[SPARC data and V9.4–V9.5 source versions](../investigations/galaxy-boundaries/2026-12-23/sources.md) · 23 December 2026. Includes input provenance, the archive checksum caveat and sources for the material analogies.
+
 The library does not conduct research in isolation. Add source cards for primary publications, instrument measurements, datasets and well-documented standards. Include which facts were actually checked, the exact version and date accessed, and conflicts with ARK or conventional models.
 
 Start from `templates/source-card.md`. Do not fabricate references, or copy full copyrighted journal articles into this directory without permission.

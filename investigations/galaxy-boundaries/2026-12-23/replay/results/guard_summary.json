@@ -1,0 +1,11 @@
+{
+  "guard": "v95_guard_photometry(1).py",
+  "guard_sha256": "a3279a835d83c43d6b80c712bfe66798cc8887bd0c146da22cd7320467dbdb47",
+  "n": 84,
+  "flat_speed_kms": 150,
+  "synthetic_original_grid": 9.53292249099242,
+  "data_median": 10.061841491159544,
+  "matched_grid_flat_median": 8.678069280939454,
+  "median_paired_ratio": 1.1658341210026664,
+  "n_data_above_flat": 51
+}

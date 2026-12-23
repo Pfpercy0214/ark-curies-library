@@ -24,3 +24,7 @@ Decision: keep the original Aetherwave repository separate; create a Markdown-fi
 - Reconstruct a source-backed chronology of hypothesis changes and equations across paper versions.
 - Record the full histories of galaxy modeling, neutron-decay studies, and quantum-framework revisions with specific tests and negative results.
 - Record the origin, evidence and wording of the environmental pressure hypothesis without projecting current definitions onto older work.
+
+## 23 December 2026 · Galaxy boundary investigation
+
+A discussion of restricted exchange led to a replay of V9.4 and V9.5. The [session record](../sessions/2026-12-23-galaxy-boundaries.md) distinguishes an imposed edge value from equilibration and retains the failed viscosity interpretation.

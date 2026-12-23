@@ -1,5 +1,7 @@
 # Claims ledger
 
+**GAL-20261223** · [Observational boundary sensitivity](../investigations/galaxy-boundaries/2026-12-23/README.md) is a reproduced numerical result for V9.4. A physical restriction on redistribution remains an [untested hypothesis](../investigations/galaxy-boundaries/2026-12-23/research-note.md). The V9.5 viscosity inference failed its flat-curve control.
+
 **Do not equate a claim type with its evidentiary status.** See `templates/claim.md` and original charter §3.2.
 
 | Claim ID | Summary | Type | Status | Scope | Primary source | Empirical cross-check |
