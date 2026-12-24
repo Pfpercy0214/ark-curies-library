@@ -1,0 +1,4 @@
+Checks passed. 12 monthly means, 17 sites in each of 2 bands, 2 ocean services, 80 cancellation scenarios.
+Remainder seasonal SD and annual rate amplitude: 3.7043517951488116 9.892662108950087e-07
+Rounding-only amplitude envelope: [3.680735959051608, 6.256538162489123]
+YS SD upper with zero or positive sample covariance: {'station': 'YS', 'period_days': '2_10', 'model': 'atmacs_ocean', 'upper_rounded_SD_nm_s2': 0.45, 'minimum_allowed_correlation': 0, 'ceiling_h_SD_nm_s2': 0.45, 'conditional_C6_ceiling_m_inv': 5.006925252241284e-27, 'required_anticorrelation_magnitude_for_1_nm_s2': 0.8930285549745876}
