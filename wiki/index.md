@@ -1,5 +1,9 @@
 # Library knowledge index
 
+[Causal slope, clocks and the Earth–atmosphere boundary](../investigations/earth-atmosphere/2026-12-24/README.md) · [24 December handoff](../sessions/2026-12-24-earth-atmosphere.md)
+
+[Galaxy boundaries, restricted transfer and steady flow](../investigations/galaxy-boundaries/2026-12-23/README.md) · [23 December handoff](../sessions/2026-12-23-galaxy-boundaries.md)
+
 This is the **AI-maintained compiled layer**. The source shelf is under `raw/`; do not edit it.
 
 ## Domains

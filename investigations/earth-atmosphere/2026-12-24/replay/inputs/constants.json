@@ -1,0 +1,17 @@
+{
+  "mass_air_kg": 5.1480e18,
+  "mass_dry_kg": 5.1352e18,
+  "mass_vapor_kg": 1.27e16,
+  "mean_pressure_Pa": 98550,
+  "paper_monthly_dry_anomaly_sd_Pa": 6.5,
+  "kg_per_hPa": 5.22371e15,
+  "G_SI": 6.67430e-11,
+  "c_m_s": 299792458,
+  "GM_earth_m3_s2": 3.986004418e14,
+  "Julian_year_days": 365.25,
+  "GRACE_HAP_slope": 0.95,
+  "GRACE_HAP_quoted_pm": 0.17,
+  "GRACE_HAP_r": 0.45,
+  "GRACE_HAP_chi2_before": 269.7,
+  "GRACE_HAP_chi2_after": 216.7
+}

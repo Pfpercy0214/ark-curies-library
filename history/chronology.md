@@ -24,3 +24,11 @@ Decision: keep the original Aetherwave repository separate; create a Markdown-fi
 - Reconstruct a source-backed chronology of hypothesis changes and equations across paper versions.
 - Record the full histories of galaxy modeling, neutron-decay studies, and quantum-framework revisions with specific tests and negative results.
 - Record the origin, evidence and wording of the environmental pressure hypothesis without projecting current definitions onto older work.
+
+## 23 December 2026 · Galaxy boundary investigation
+
+A discussion of restricted exchange led to a replay of V9.4 and V9.5. The [session record](../sessions/2026-12-23-galaxy-boundaries.md) distinguishes an imposed edge value from equilibration and retains the failed viscosity interpretation.
+
+## 24 December 2026 · Causal slope and the atmosphere
+
+The [Earth investigation](../investigations/earth-atmosphere/2026-12-24/README.md) follows the restricted-exchange discussion into clock comparisons and atmospheric loading. The [source trail](../investigations/earth-atmosphere/2026-12-24/sources.md) records the earlier meniscus descriptions. The [handoff](../sessions/2026-12-24-earth-atmosphere.md) separates the numerical checks from the physical hypothesis.

@@ -8,3 +8,11 @@
 | D-004 | 2026-10-31 | External empirical verification required for claims beyond mathematical consistency | AI-to-AI agreement cannot validate physical law | Review after initial investigations |
 | D-005 | 2026-10-31 | Build linked Markdown wiki with durable indexes and sessions | Support incremental knowledge accumulation across agents | Corpus outgrows index-based navigation |
 | D-006 | 2026-10-31 | No automatic promotion of ARK-specific claims to established scientific law | Guard against confirmation loops | Independent experimental discriminant passes |
+
+## 23 December 2026 · Interpreting galaxy cutoffs
+
+[Retain the numerical boundary effect as a diagnostic](../investigations/galaxy-boundaries/2026-12-23/README.md). Require an independently defined physical interface and controls for coverage before attributing the response to restricted transport.
+
+## 24 December 2026 · Residuals and environmental pressure
+
+[Retain the pressure and gravity comparisons](../investigations/earth-atmosphere/2026-12-24/README.md) as conditional benchmarks. Count shared interfaces once. Before identifying a remainder with ΔSₜ, require an independently fixed coupling, a definition of the system boundary and a test of correlated errors and cancellation. Preserve the distinction between a clock ratio and a proposed material geometry.

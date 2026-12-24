@@ -1,0 +1,99 @@
+{
+  "solver": "ark_v94_scalar_geom.py",
+  "input_zip": "SPARC_175_rotmod(20260830-044843).zip",
+  "sha256_source": "ec787ed70761fc37ddf351f9e1fddac59a7e8b1568c7695b7937efaf4ccce798",
+  "sha256_data": "e7fb899a0a41d93f2f29ce4722e3c772cedc61f0bca39fe778670e931e257377",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "galaxies": 175,
+  "points": 3391,
+  "eligible_galaxies": 84,
+  "original": {
+    "yd": 0.5,
+    "yb": 0.7,
+    "points": 3213,
+    "rms_kms": 30.55006251533032
+  },
+  "fixed_replay": {
+    "yd": 0.475,
+    "yb": 0.35,
+    "points": 3213,
+    "rms_kms": 24.359981639168655
+  },
+  "max_carry_discrepancy_kms": 5.4001247917767614e-12,
+  "last_scored": 0,
+  "last_target_exceeds_1": 175,
+  "last_pred_max_kms": 1.1814088630782218e-11,
+  "cuts": {
+    "0.9": {
+      "galaxies": 84,
+      "compared_points": 1604,
+      "actual_fraction_median": 0.8757735618512171,
+      "rerun": {
+        "q25_median_q75_abs_kms": [
+          0.4105045366886646,
+          1.1594991737023168,
+          2.9551414776257694
+        ],
+        "median_signed_kms": -0.0015645052136996074,
+        "galaxies_median_lower": 43
+      },
+      "reset": {
+        "q25_median_q75_abs_kms": [
+          3.951837845616671,
+          7.0131122984815235,
+          11.363254766462724
+        ],
+        "median_signed_kms": -7.0131122984815235,
+        "galaxies_median_lower": 84
+      }
+    },
+    "0.8": {
+      "galaxies": 84,
+      "compared_points": 1604,
+      "actual_fraction_median": 0.7732808759985865,
+      "rerun": {
+        "q25_median_q75_abs_kms": [
+          0.9295830452246419,
+          2.4213557388669322,
+          3.907046213423576
+        ],
+        "median_signed_kms": -0.5281277588785045,
+        "galaxies_median_lower": 49
+      },
+      "reset": {
+        "q25_median_q75_abs_kms": [
+          7.644139492116501,
+          12.637595789243543,
+          21.341514739496024
+        ],
+        "median_signed_kms": -12.637595789243543,
+        "galaxies_median_lower": 84
+      }
+    },
+    "0.7": {
+      "galaxies": 84,
+      "compared_points": 1604,
+      "actual_fraction_median": 0.6812678178487421,
+      "rerun": {
+        "q25_median_q75_abs_kms": [
+          1.3681410825004567,
+          2.8692870670751063,
+          5.741320708381217
+        ],
+        "median_signed_kms": -0.5986859345103259,
+        "galaxies_median_lower": 49
+      },
+      "reset": {
+        "q25_median_q75_abs_kms": [
+          11.157799355297481,
+          18.381869811617907,
+          30.865162929731646
+        ],
+        "median_signed_kms": -18.381869811617907,
+        "galaxies_median_lower": 84
+      }
+    }
+  }
+}
