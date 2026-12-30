@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "revision": 1,
+  "updated_date": "2026-12-29",
+  "owner": "Shortlist empirical physics papers",
+  "timezone": "America/Chicago",
+  "shared_index": "../RESEARCH_INDEX.md",
+  "research_checkpoint_read_only": "../CHECKPOINT.json",
+  "last_completed_shortlist": "2026-12-24",
+  "last_covered_local_date": "2026-12-24",
+  "boundary_rule": "Include the boundary day for late announcements. Deduplicate by persistent identifier and version, tracking substantive revisions separately. Advance only after a completed reviewed scan. A failed or incomplete scan leaves a gap to cover.",
+  "records": [
+    {
+      "date": "2026-12-17",
+      "coverage_start": "2026-12-10",
+      "coverage_end": "2026-12-17",
+      "state": "partial_reconstruction",
+      "record": "2026-12-17/README.md",
+      "papers": [
+        "2612.27219v1",
+        "2612.26826v1",
+        "2612.22829v1"
+      ],
+      "context": [
+        "2612.13955"
+      ],
+      "unresolved": "Unidentified wide-binary context item. Original Markdown unavailable."
+    },
+    {
+      "date": "2026-12-24",
+      "coverage_start": "2026-12-17",
+      "coverage_end": "2026-12-24",
+      "state": "original_markdown_recovered",
+      "record": "2026-12-24/ARK_Literature_2026-12-24.md",
+      "papers": [
+        "2612.38368v1",
+        "2612.38363v1",
+        "2612.39270v1"
+      ],
+      "unresolved": "An unverified lead in the exclusions is outside the selected set."
+    }
+  ]
+}

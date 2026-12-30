@@ -4,7 +4,7 @@ Scope: Gravity, orbital mechanics, spacetime, gradients and equilibrium conditio
 
 ## Automated research continuation
 
-- [Current ARK checkpoint and session records](../../investigations/automated-research/README.md): accepted progress through the preserved R2A screen, with R2B ready and future experiments kept separately from historical papers.
+- [Shared ARK research index](../../investigations/automated-research/RESEARCH_INDEX.md) · Follow the current experiment, weekly evidence reviews and linked manual investigations. The dated handoffs preserve previous conclusions and limitations.
 
 ## Established relations and external evidence
 

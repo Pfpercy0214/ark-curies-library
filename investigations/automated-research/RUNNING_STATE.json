@@ -1,18 +1,20 @@
 {
   "schema_version": 1,
-  "updated_date": "2026-12-18",
+  "updated_date": "2026-12-29",
   "active_run": null,
-  "accepted_checkpoint_revision": 2,
+  "accepted_checkpoint_revision": 3,
   "last_completed_research": "R2B",
   "last_verified_research_delivery": {
-    "kind": "saved_record_export_and_transcription_rerun",
-    "date": "2026-12-17",
-    "commit": "36e07f71b4d3a9a7a92ecd82d39949231b14e7f2",
-    "path": "../radiation-response/2026-12-17-r2a-record-export/"
+    "kind": "reviewed_conditional_R2B",
+    "date": "2026-12-18",
+    "commit": "5c0c90624401f502433106e6bf623a22c48e9c6a",
+    "path": "runs/2026-12-18-r2b/",
+    "verification_date": "2026-12-29",
+    "verified_manifest_entries": 10
   },
   "unattended_github_write_verified": true,
-  "publication_state": "submitted",
+  "publication_state": "verified",
   "submitted_record": "runs/2026-12-18-r2b/",
   "start_commit": "c266604ecb59febeacab5a4c0b36f9f27996d942",
-  "note": "Scheduled start branch write and readback verified; final commit delivery requires external receipt."
+  "note": "R2B confirmed at the review branch head and all ten manifest entries checked on 29 December. The continuation setup is administrative. No R3 experiment has started."
 }

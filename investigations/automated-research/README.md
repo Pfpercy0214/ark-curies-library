@@ -6,20 +6,23 @@ The owner authorized routine public uploads of reviewed automated research on **
 
 ## Start here
 
+**[Open the shared research index](RESEARCH_INDEX.md)** before either task. It connects the live experiment, Thursday paper coverage, both manual handoffs and the next decision. The current trial supersedes the December closeout.
+
 - [Current checkpoint](CHECKPOINT.json): accepted research progress and the next ready question.
 - [Run status](RUNNING_STATE.json): the current attempt, if any; a start marker is not proof of completion.
 - [Working instructions](AGENTS.md): research, review, publication and recovery procedure.
 - [Session layout](runs/README.md): how future dated records are stored.
 - [Scoped rights notice](LICENSE.md): reading, study and citation are welcome; existing licenses retain their scope.
 
-## Preserved work and next step
+## Preserved work at the start of the extension
 
 | Step | Research / preservation dates | Record and status |
 | --- | --- | --- |
-| R0 | Reproduced 14 December 2026 | The original radiation pipeline was computationally reproduced. Its continuity is recorded in the [R1 checkpoint](../radiation-response/2026-12-15-r1-reconstruction/CHECKPOINT.json). Reproduction is not independent empirical confirmation. |
+| R0 | [Reproduced 14 December 2026](backfill/2026-12-14-r0/README.md) | The original radiation pipeline was computationally reproduced. Its continuity is recorded in the [R1 checkpoint](../radiation-response/2026-12-15-r1-reconstruction/CHECKPOINT.json). Reproduction is not independent empirical confirmation. |
 | R1 | Reconstructed 15 December 2026 | [Field, stiffness and boundary audit](../radiation-response/2026-12-15-r1-reconstruction/README.md). This is a newly executed reconstruction; the original 14 December artifact was not recovered. |
 | R2A | Research 16 December; exported 17 December 2026 | [Mercury screening record](../radiation-response/2026-12-17-r2a-record-export/README.md). Preserved text and exact compact-code transcriptions, with new execution receipts. The original frozen ZIP was not recovered. |
-| R2B | Ready; not performed by this setup | Assess a monotone response that saturates at high radiation density, separating local force-shape constraints from absolute normalization between environments. See the checkpoint for the gate. |
+| R2B | 18 December 2026 | [Conditional saturation analysis](runs/2026-12-18-r2b/README.md) with a distinct review. The response scale remains uncalibrated. |
+| R3 | Next at the 29 December handoff | Assess differential radiation exposure with one apparatus and its actual field and torque geometry. Follow the live checkpoint for later progress. |
 
 The R1 and R2A packages stay at their original paths with their existing hashes and provenance. New sessions belong under `runs/YYYY-MM-DD-experiment/`. Each completed session should include its question and frozen assumptions, actual work and outputs, sources, separate review, limitations, and next action. A negative or underdetermined result is worth preserving.
 
@@ -31,4 +34,4 @@ The checkpoint in this folder is the current continuation record. Older private-
 
 Each scheduled run must check access in its own execution context and verify a published commit by reading it back. An interactive upload does not prove that a later unattended write will succeed. If delivery fails, preserve the work in an available authorized private store, identify the exact failed operation, and distinguish scientific completion from delivery status.
 
-The existing three-session trial remains unchanged. Its final planned session is **18 December 2026, around 7 p.m. America/Chicago**, with a synthesis of the completed work. This organizational setup is not an additional research session and does not extend the trial.
+The owner extended research through January 2027. The 14 scheduled sessions begin 30 December and end 29 January. Weekly [literature records](literature/README.md) use a separate coverage history and continue beyond the research trial. All routine writes stay inside this folder. The [shared index](RESEARCH_INDEX.md) links the two tasks to the manually reviewed work in PR #6. The original trial dates in earlier records are historical.

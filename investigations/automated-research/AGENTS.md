@@ -8,7 +8,24 @@ Earlier task and saved-record statements that prohibited future public uploads a
 
 The root agent contract, policies and epistemic charter still govern research integrity. Never modify `raw/`, its manifest, or the existing R1 and R2A packages. Routine scheduled changes belong in this folder, including any source notes, claim records and handoff needed for that session. Navigation changes elsewhere were part of the one-time setup and are not necessary for each run.
 
-## Read current state before starting
+## Shared work since 29 December 2026
+
+The owner extended the research trial through 31 January 2027 and authorized routine backup of reviewed literature sessions here. The first trial is closed. Its final-session wording in immutable packages records history. Both current tasks use the same research branch in draft PR #5. Automated publication stays inside this folder. No task may change access, merge, write to main, alter historical sources or disclose private identifiers, unpublished correspondence, access credentials or restricted source material.
+
+### Required intake for both tasks
+
+1. Resolve the current remote head before each session. At that commit read [the shared index](RESEARCH_INDEX.md), [research state](CHECKPOINT.json), [attempt state](RUNNING_STATE.json), [literature state](literature/CHECKPOINT.json), this document and the preceding reviewed work. Compare index and checkpoints against actual run folders, manifests, prior task receipts and verified private fallbacks. If they differ, investigate before advancing. A prior snapshot is for recovery only.
+2. Inspect PR #6 at its current head. Read the Dec 23 galaxy and Dec 24 Earth–atmosphere research summaries, their discussion notes and handoffs, plus relevant later work. The shared index has exact fallback links. Check for newly indexed manual sessions or relevant later reviewed records. Record the source revision actually used. If a source is unavailable, record the gap and avoid unsupported claims or advancing its intake cursor.
+3. Check the scheduled local date and task before retrying. Recover any pending backup first. Verify the complete record and whether its commit is on the branch. A completed occurrence returns its existing receipt. An active or uncertain write requires reconciliation. Never run a second experiment solely because a prior upload failed.
+
+### Separate responsibilities
+
+- **Research.** Read all literature entries and manual changes since the last processed cursors, starting with both December shortlists and both PR #6 handoffs. For each, record a decision to apply, test, defer or reject it with reasons. Only reviewed research can advance the scientific checkpoint and intake cursors. Add the dated run, its review, hashes and receipt, update the research section of the shared index, and finish the attempt in the same guarded commit. Preserve trial dates and history. Unresolved or unreviewed work stays partial.
+- **Literature.** Read the research goals to focus the scan. Preserve a dated private Markdown copy as well as a public [literature folder](literature/README.md). Publish the reviewed record, references, coverage, method, tests, gaps and hashes with an appended index entry and the literature checkpoint in one guarded commit. Record a completed empty scan too. Never alter research progress, its cursors or RUNNING_STATE.json. The research start marker below is for the research task only. Track unfinished scans through the private fallback and literature records.
+- **Shared writes.** Resolve the head again immediately before publishing. If it changed, re-read both checkpoints, the shared index and affected paths, preserve the other task’s work and rebuild on the new head. Reassess any changed scientific premise. Guard the branch update with its expected SHA and force disabled. A new branch, a force push or a duplicate publication is not a recovery method.
+- **Recovery.** A verified full private package can bridge a GitHub outage. Inspect recent task results and dated saved records each time. When access returns, reconcile and publish any missing reviewed records first, oldest first. Preserve the scheduled occurrence and distinguish a later recovery date. Keep both the scientific result and delivery gap visible until remote readback succeeds. A partial record cannot replace a complete one. If one store is unavailable, preserve work in the other without claiming both succeeded.
+
+## Research task · Read current state before starting
 
 1. Resolve the current remote head of the authorized branch. Read this file, `CHECKPOINT.json`, `RUNNING_STATE.json` and the relevant predecessor records at that observed commit. A pinned older commit is a recovery anchor, not a reason to ignore later accepted progress. Do not rely on a previous temporary filesystem.
 2. Treat `CHECKPOINT.json` as accepted research state and `RUNNING_STATE.json` as attempt metadata. The latter cannot establish that an experiment succeeded. The original Library checkpoint stopped at R0; it must not roll back the GitHub R1/R2A continuation. Check the latest available task result for a verified private fallback newer than the GitHub checkpoint. If another store contains valid later work, inspect and reconcile its actual record before proceeding.
@@ -40,4 +57,6 @@ If publication fails or its outcome is uncertain, preserve available evidence, i
 
 ## Finish the session
 
-Give a concise update with the question, actual result, review outcome, next step and verified links. State separately whether scientific work and GitHub delivery completed. The current schedule is the existing three-session trial, ending with the planned 18 December 2026 session. On that session, synthesize R0, reconstructed R1, R2A and any new work, and leave one ready next experiment. Do not extend the schedule automatically.
+Return the question, actual result, separate review outcome, handoff decision, next ready action and verified links. State scientific completion and delivery separately, including any missing backup, commit, branch or recovery detail. Report the containing commit in the receipt after readback.
+
+The research extension covers Monday, Wednesday and Friday evenings from 30 December 2026 through the end of January 2027 in America/Chicago. On the final scheduled research session, 29 January, synthesize the trial from R0 through the latest reviewed work, account for new literature, manual findings, failed or incomplete deliveries and leave one ready experiment. Do not self-extend. The separate weekly literature search remains active.

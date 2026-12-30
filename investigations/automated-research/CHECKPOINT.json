@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "revision": 2,
-  "checkpoint_id": "ARK-automated-research-2026-12-17",
-  "updated_date": "2026-12-18",
-  "record_type": "reviewed_conditional_R2B",
+  "revision": 3,
+  "checkpoint_id": "ARK-automated-research-2026-12-29",
+  "updated_date": "2026-12-29",
+  "record_type": "administrative_continuation_after_reviewed_R2B",
   "accepted_research_through": "R2B",
   "accepted_does_not_mean": "Empirical validation of ARK or acceptance of a proposed mechanism.",
-  "source_branch_head": "c266604ecb59febeacab5a4c0b36f9f27996d942",
+  "source_branch_head": "5c0c90624401f502433106e6bf623a22c48e9c6a",
   "repository": "Pfpercy0214/ark-curies-library",
   "publication": {
     "owner_authorization_date": "2026-12-17",
@@ -18,7 +18,9 @@
     "routine_run_status_markers_authorized": true,
     "merge_authorized": false,
     "access_settings_changed": false,
-    "delivery_verification": "Confirm branch inclusion and read back the committed artifacts before claiming delivery."
+    "delivery_verification": "Confirm branch inclusion and read back the committed artifacts before claiming delivery.",
+    "shared_index": "RESEARCH_INDEX.md",
+    "literature_authorization_date": "2026-12-29"
   },
   "completed": [
     {
@@ -83,23 +85,78 @@
   },
   "trial": {
     "timezone": "America/Chicago",
+    "owner_extension_date": "2026-12-28",
     "planned_dates": [
-      "2026-12-14",
-      "2026-12-16",
-      "2026-12-18"
+      "2026-12-30",
+      "2027-01-01",
+      "2027-01-04",
+      "2027-01-06",
+      "2027-01-08",
+      "2027-01-11",
+      "2027-01-13",
+      "2027-01-15",
+      "2027-01-18",
+      "2027-01-20",
+      "2027-01-22",
+      "2027-01-25",
+      "2027-01-27",
+      "2027-01-29"
     ],
     "local_time": "19:00",
-    "timing": "approximately; existing flexible schedule",
-    "last_planned_session": "2026-12-18",
-    "final_session_action": "Synthesize completed R0, reconstructed R1, R2A and any new work; leave one ready experiment.",
+    "timing": "Existing flexible schedule, Monday, Wednesday and Friday",
+    "last_planned_session": "2027-01-29",
+    "authorized_through_local_date": "2027-01-31",
+    "final_session_action": "Synthesize R0 through the latest reviewed research, the disposition of new literature and manual work, remaining uncertainties and backup gaps. Leave one ready experiment. Do not self-extend.",
     "automatic_extension_authorized": false,
     "setup_is_additional_research_session": false,
-    "status": "completed_no_extension"
+    "status": "scheduled",
+    "scope": "Research only. The weekly literature task continues separately."
   },
   "state_rules": {
     "accepted_state": "This GitHub checkpoint and valid later reviewed records are authoritative for continuation; do not roll back to the older R0-only Library checkpoint.",
     "active_attempt": "RUNNING_STATE.json is separate attempt metadata and cannot prove scientific completion.",
     "history": "Preserve historical private-only wording; owner authorization on December 17 supersedes it only for this publication scope.",
-    "fallback": "If GitHub is blocked, verify a complete authorized private save and report the exact incomplete delivery stage."
+    "fallback": "If GitHub is blocked, verify a complete authorized private save and report the exact incomplete delivery stage.",
+    "trial": "The explicit December extension replaces the prior three-session limit for this trial. The earlier record remains historical.",
+    "ownership": "Only the research coordinator may update this file. Literature updates its own checkpoint. Both tasks reconcile the shared index at the current head before publication.",
+    "recovery": "Carry failed deliveries forward. Reconcile verified private work or orphaned records before any rerun. Preserve conflicts without overwriting."
+  },
+  "trial_history": [
+    {
+      "timezone": "America/Chicago",
+      "planned_dates": [
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-18"
+      ],
+      "local_time": "19:00",
+      "timing": "approximately; existing flexible schedule",
+      "last_planned_session": "2026-12-18",
+      "final_session_action": "Synthesize completed R0, reconstructed R1, R2A and any new work; leave one ready experiment.",
+      "automatic_extension_authorized": false,
+      "setup_is_additional_research_session": false,
+      "status": "completed_no_extension"
+    }
+  ],
+  "context": {
+    "index": "RESEARCH_INDEX.md",
+    "literature_checkpoint": "literature/CHECKPOINT.json",
+    "manual_baseline": {
+      "pull_request": 6,
+      "head_at_setup": "2d2fb4f76cdfc5942892ddf1e1edfba4a89a6e89",
+      "paths": [
+        "sessions/2026-12-23-galaxy-boundaries.md",
+        "investigations/galaxy-boundaries/2026-12-23/README.md",
+        "investigations/galaxy-boundaries/2026-12-23/research-note.md",
+        "sessions/2026-12-24-earth-atmosphere.md",
+        "investigations/earth-atmosphere/2026-12-24/README.md",
+        "investigations/earth-atmosphere/2026-12-24/research-note.md"
+      ]
+    },
+    "processed_through": {
+      "literature_local_date": null,
+      "manual_commit": null
+    },
+    "rule": "Before choosing a step, read the current PR #6 records, later relevant handoffs and each unprocessed literature entry. Record use, deferral or conflict and why, plus the files and revisions actually consulted. Only advance these cursors with a reviewed research commit. A null cursor means no intake yet."
   }
 }
