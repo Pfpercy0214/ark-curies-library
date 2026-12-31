@@ -1,17 +1,9 @@
 {
   "schema_version": 1,
   "updated_date": "2026-12-30",
-  "active_run": {
-    "key": "2026-12-30-r3",
-    "scheduled_local": "2026-12-30T19:00:00-06:00",
-    "timezone": "America/Chicago",
-    "actual_start_utc": "2026-12-31T01:36:38.662490Z",
-    "stage": "intake_complete_experiment_start",
-    "source_checkpoint_revision": 3,
-    "source_head": "d1cef548412f959cefa4bc167f7f437d80d4617b"
-  },
-  "accepted_checkpoint_revision": 3,
-  "last_completed_research": "R2B",
+  "active_run": null,
+  "accepted_checkpoint_revision": 4,
+  "last_completed_research": "R3A",
   "last_verified_research_delivery": {
     "kind": "reviewed_conditional_R2B",
     "date": "2026-12-18",
@@ -21,8 +13,8 @@
     "verified_manifest_entries": 10
   },
   "unattended_github_write_verified": true,
-  "publication_state": "verified",
-  "submitted_record": "runs/2026-12-18-r2b/",
-  "start_commit": "c266604ecb59febeacab5a4c0b36f9f27996d942",
-  "note": "R3 started; accepted state remains R2B."
+  "publication_state": "submitted",
+  "submitted_record": "runs/2026-12-30-r3/",
+  "start_commit": "1d4556f9cfd314bec79438e9156d6bd44137d35a",
+  "note": "R3A conditional sensitivity completed and reviewed; containing commit must be verified remotely. Actual empirical R3 remains open. Previous R2B verification retained."
 }

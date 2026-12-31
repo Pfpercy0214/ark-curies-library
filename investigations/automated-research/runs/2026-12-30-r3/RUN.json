@@ -1,0 +1,29 @@
+{
+  "run_key": "2026-12-30-r3",
+  "research_step": "R3A",
+  "scheduled_occurrence": "2026-12-30T19:00:00-06:00",
+  "actual_start_utc": "2026-12-31T01:36:38.662490Z",
+  "source_checkpoint_revision": 3,
+  "source_commit": "d1cef548412f959cefa4bc167f7f437d80d4617b",
+  "manual_commit": "2d2fb4f76cdfc5942892ddf1e1edfba4a89a6e89",
+  "observed_parent_commit": "1d4556f9cfd314bec79438e9156d6bd44137d35a",
+  "scientific_status": "reviewed_conditional_prospective_sensitivity_complete_empirical_gate_open",
+  "execution": "separate JavaScript primary and review calls; reproduced at assembly",
+  "primary_checks": 7,
+  "review_checks": 4,
+  "prior_manifest_entries_verified": 13,
+  "review": "distinct same-assistant pass",
+  "start_write_verified": true,
+  "publication_state": "submitted",
+  "end_time_note": "Containing commit records publication time; exact completion not separately recorded",
+  "next": "R3B independent exposure and actual geometry gate",
+  "limitations": [
+    "synthetic geometry",
+    "fixed unmeasured shell coefficient",
+    "uniform ideal radiation exposure",
+    "uncalibrated response parameters",
+    "no measured differential torque",
+    "partial historical shortlist"
+  ],
+  "trial_complete": false
+}

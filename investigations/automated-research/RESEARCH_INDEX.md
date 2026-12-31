@@ -6,9 +6,9 @@
 
 ## Research handoff
 
-**Accepted through R2B · Next R3 · Trial ends 31 January 2027.** R3 asks whether a differential radiation enclosure experiment using the same apparatus can distinguish a fixed response from the null prediction. Model the actual spatial field and integrate the torque. Identify independent exposure and source geometry, fix a response or report sensitivity only, and specify thermal, optical, pressure, geometry and mass-energy controls in advance. Keep one normalization across environments.
+**Accepted through R3A (conditional prospective sensitivity) · Next R3B · Trial ends 31 January 2027.** [30 Dec R3A record](runs/2026-12-30-r3/README.md) · [review](runs/2026-12-30-r3/REVIEW.md) · [intake dispositions](runs/2026-12-30-r3/INTAKE.md). For the fixed illustrative R2B law a specified finite spherical enclosure and integrated source-reversal torque yield +4.3378% ideal 4 K/300 K contrast, zero 40 K or 77 K/300 K contrast, and an ideal uniform warm energy admixture threshold 0.0163147%. No independent wall coupling, response scale, actual exposure or torque series. R3B: obtain independently measured radiance/view factors, material and source geometry or explicitly document missing inputs; solve real nonuniform boundary and integrate torque before comparison, with one normalization and conventional controls. Previous R2B record remains linked below.
 
-The first resumed session must reconcile both literature records and the manual handoffs below. Record what each changes or why it is deferred. The next coordinator must update this section with the latest reviewed record, outstanding work, input revisions consulted, remaining uncertainty, one concrete next action and a link to the previous entry. Append each new run to the history.
+The first resumed session reconciled both literature records and manual handoffs at 2d2fb4f76cdfc5942892ddf1e1edfba4a89a6e89; see [intake](runs/2026-12-30-r3/INTAKE.md). Dec 17 reconstruction gaps remain; galaxy coverage controls and Earth covariance/ordinary load corrections carry forward; lensing and astronomical tests deferred pending signed mapping and independent geometry. Literature cursor through Dec 24; manual cursor through PR #6 observed head. Both literature manifests and R2B manifest checked (13 entries). The next coordinator must update this section with the latest reviewed record, outstanding work, input revisions consulted, remaining uncertainty, one concrete next action and a link to the previous entry. Append each new run to the history.
 
 | Research step | Record | What carries forward |
 | --- | --- | --- |
@@ -16,6 +16,8 @@ The first resumed session must reconcile both literature records and the manual 
 | R1 · 15 Dec | [Reconstructed field audit](../radiation-response/2026-12-15-r1-reconstruction/README.md) | The exterior conclusion is conditional on the boundary and acceleration mapping. |
 | R2A · 16 Dec | [Mercury screening record](../radiation-response/2026-12-17-r2a-record-export/README.md) | Conditional sensitivity. The screening allowance carries no statistical confidence level. |
 | R2B · 18 Dec | [Saturation and normalization](runs/2026-12-18-r2b/README.md) · [Review](runs/2026-12-18-r2b/REVIEW.md) · [Commit](https://github.com/Pfpercy0214/ark-curies-library/commit/5c0c90624401f502433106e6bf623a22c48e9c6a) | A plateau can hide a local force-shape change. Mixed exposure and cross-environment normalization remain unresolved. |
+
+| R3A · 30 Dec | [Enclosure sensitivity](runs/2026-12-30-r3/README.md) · [Review](runs/2026-12-30-r3/REVIEW.md) | Exact finite idealized interface and torque calculation; warm leakage can remove contrast. Actual R3 remains untested. |
 
 ## Manual research handoffs
 

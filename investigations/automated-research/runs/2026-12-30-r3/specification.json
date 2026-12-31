@@ -1,0 +1,69 @@
+{
+  "mode": "prospective synthetic sensitivity; not calibrated material law or empirical test",
+  "model": "R2B-compact-plateau-v1, unchanged B=1/9 and s=1e-9 J/m3; C.6 negative branch",
+  "equation": "div(f grad Phi)=4 pi G0 rho; g=-grad Phi; G0=G_w f_w; Phi=c^2 F",
+  "normalization": {
+    "G_w": 6.6743e-11,
+    "units": "m3 kg^-1 s^-2",
+    "note": "Illustrative common warm normalization, not derived or separately fitted. Outside coefficient fixed f_w=10/9; null has all coefficients unity and same warm G."
+  },
+  "B": 0.1111111111111111,
+  "s_J_m3": 1e-9,
+  "geometry": {
+    "cavity_radius_m": 0.1,
+    "shell_outer_radius_m": 0.12,
+    "shell_coefficient": 1,
+    "shell_note": "Chosen fixed effective coefficient, not a measured radiation density or claim about wall material",
+    "source_mass_each_kg": 1,
+    "source_radius_m": 0.025,
+    "source_center_radius_m": 0.25,
+    "source_angles_deg": [
+      45,
+      -45
+    ],
+    "antipodal_source_pair": true,
+    "test_mass_each_kg": 0.05,
+    "test_radius_m": 0.01,
+    "test_center_radius_m": 0.04,
+    "antipodal_test_pair": true,
+    "homogeneous_spheres": true
+  },
+  "blackbody": {
+    "c": 299792458,
+    "sigma": 5.670374419e-8,
+    "T_K": [
+      4,
+      20,
+      30,
+      40,
+      77,
+      300
+    ],
+    "u": "4 sigma T^4/c",
+    "leak": "spatially uniform energy mixture of 4 K and 300 K; not geometric aperture fraction",
+    "leak_fractions": [
+      0,
+      0.000001,
+      0.00001,
+      0.0001,
+      "analytic saturation threshold",
+      0.001
+    ]
+  },
+  "metric": "(source-reversal torque cold / source-reversal torque warm)-1; common calibration; signed",
+  "series": {
+    "lmax": 40,
+    "check_lmax": 20
+  },
+  "prospective_screen": {
+    "illustrative_target_ppm": 100,
+    "meaning": "instrument sensitivity planning only; no confidence bound; example 5 sigma discrimination of 100 ppm requires combined standard uncertainty <=20 ppm with justified covariance and systematic budget"
+  },
+  "known_targets": "R2B illustrative plateau and earlier heterogeneous G values; no actual exposure or measured torque available; all geometry synthetic; no fit",
+  "failure_criteria": [
+    "direct Newtonian control and numerical convergence must pass",
+    "an empirically calibrated law fails if its signed contrast disagrees with blinded corrected same-apparatus contrast beyond predeclared combined uncertainty",
+    "if exposure is on same plateau, test is nondiscriminating, not a null rejection",
+    "unmeasured wall coefficient, source geometry or leakage makes actual prediction underdetermined"
+  ]
+}

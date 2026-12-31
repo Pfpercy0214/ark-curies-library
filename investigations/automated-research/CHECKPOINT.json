@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "revision": 3,
-  "checkpoint_id": "ARK-automated-research-2026-12-29",
-  "updated_date": "2026-12-29",
-  "record_type": "administrative_continuation_after_reviewed_R2B",
-  "accepted_research_through": "R2B",
+  "revision": 4,
+  "checkpoint_id": "ARK-automated-research-2026-12-30-r3a",
+  "updated_date": "2026-12-30",
+  "record_type": "reviewed_conditional_prospective_sensitivity",
+  "accepted_research_through": "R3A",
   "accepted_does_not_mean": "Empirical validation of ARK or acceptance of a proposed mechanism.",
-  "source_branch_head": "5c0c90624401f502433106e6bf623a22c48e9c6a",
+  "source_branch_head": "1d4556f9cfd314bec79438e9156d6bd44137d35a",
   "repository": "Pfpercy0214/ark-curies-library",
   "publication": {
     "owner_authorization_date": "2026-12-17",
@@ -57,6 +57,14 @@
       "record": "runs/2026-12-18-r2b/README.md",
       "summary": "Plateau can hide local shape deviations; uniform normalization contrast remains; ideal spherical inclusion transfers multipole l by (2l+1)fw/(l fc+(l+1)fw). Cryogenic G measurement not uniform bath.",
       "limitation": "Synthetic B and s; no independently calibrated response or actual exposure geometry, no fit or empirical bound."
+    },
+    {
+      "id": "R3A",
+      "research_date": "2026-12-30",
+      "status": "conditional_prospective_sensitivity_complete_empirical_R3_open",
+      "record": "runs/2026-12-30-r3/README.md",
+      "summary": "Finite spherical enclosure, external source pair and passive finite spherical test pair: exact multipole transmission and integrated source-reversal torque. Fixed illustrative R2B plateau gives +4.3378449% ideal 4K/300K contrast, zero 40K/77K vs 300K; 0.0163147% uniform warm energy admixture saturates at 4K. Primary 7/7, separate review 4/4.",
+      "limitation": "No real apparatus exposure, independently measured wall coefficient, amplitude/scale or torque data; sensitivity only."
     }
   ],
   "carry_forward": [
@@ -70,17 +78,18 @@
     "R2A did not perform an ephemeris refit, covariance analysis, relativistic completion, exact perturbed-orbit integration or strong-branch exclusion.",
     "The unsaturated square-root radiation response failed as a universal law under its stated assumptions; the infrared cross-galaxy comparison was unfavorable, the small bolometric comparison inconclusive, and resolved-light results sample-sensitive.",
     "M33's vertical radiation geometry is not fixed by in-plane data. Static curves do not determine relaxation times. Directional overlap requires an additional explicit response law.",
-    "R2B: static negative-branch transformation div(f grad F)=alpha rho/A, g=-c^2 grad F; homogeneous bracketing theorem conditional; actual nonuniform apparatus needs boundary solution."
+    "R2B: static negative-branch transformation div(f grad F)=alpha rho/A, g=-c^2 grad F; homogeneous bracketing theorem conditional; actual nonuniform apparatus needs boundary solution.",
+    "R3A: ideal 4 K bath may be nondiscriminating if small warm radiative admixture crosses arbitrary plateau; 77 K vs 300 K both plateau under fixed illustrative s. Need independently mapped u(x), material response and fixed geometry; use source-reversal torque with common normalization and controls. No empirical bound."
   ],
   "next_ready_question": {
-    "id": "R3",
+    "id": "R3B",
     "status": "ready_not_started",
-    "question": "Can a same-apparatus differential radiation enclosure test distinguish a fixed scalar f(u) from null after solving the actual field and torque geometry?",
+    "question": "Can independently documented radiation and source geometry support an actual differential enclosure prediction, including finite apertures and wall emission?",
     "gates": [
-      "independently measured radiation exposure and calibrated fixed source mass geometry",
-      "freeze response law and amplitude/scale or explicitly report sensitivity only",
-      "solve piecewise spatial field and integrate torque before data comparison",
-      "predeclare thermal, pressure, optical, geometry and mass-energy controls; no separate normalization"
+      "Seek paired same-apparatus source-modulated torque and measured radiance/geometry; if unavailable, identify needed measurement inputs",
+      "Keep frozen R2B example as sensitivity only; independently constrain material coefficients and response or state underdetermined",
+      "Solve nonuniform spatial field and integrated torque before accessing target; include pressure, thermal, optical, mass-energy and covariance controls",
+      "Do not treat bath temperature, aperture area or heat load as measured u(x)."
     ]
   },
   "trial": {
@@ -154,9 +163,11 @@
       ]
     },
     "processed_through": {
-      "literature_local_date": null,
-      "manual_commit": null
+      "literature_local_date": "2026-12-24",
+      "manual_commit": "2d2fb4f76cdfc5942892ddf1e1edfba4a89a6e89"
     },
-    "rule": "Before choosing a step, read the current PR #6 records, later relevant handoffs and each unprocessed literature entry. Record use, deferral or conflict and why, plus the files and revisions actually consulted. Only advance these cursors with a reviewed research commit. A null cursor means no intake yet."
+    "rule": "Before choosing a step, read the current PR #6 records, later relevant handoffs and each unprocessed literature entry. Record use, deferral or conflict and why, plus the files and revisions actually consulted. Only advance these cursors with a reviewed research commit. A null cursor means no intake yet.",
+    "latest_intake": "runs/2026-12-30-r3/INTAKE.md",
+    "intake_limitations": "Dec 17 shortlist partial reconstruction; unidentified context and unverified excluded leads not adopted; targeted private fallback search nonexhaustive."
   }
 }
