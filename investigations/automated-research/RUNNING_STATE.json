@@ -1,7 +1,15 @@
 {
   "schema_version": 1,
-  "updated_date": "2026-12-29",
-  "active_run": null,
+  "updated_date": "2026-12-30",
+  "active_run": {
+    "key": "2026-12-30-r3",
+    "scheduled_local": "2026-12-30T19:00:00-06:00",
+    "timezone": "America/Chicago",
+    "actual_start_utc": "2026-12-31T01:36:38.662490Z",
+    "stage": "intake_complete_experiment_start",
+    "source_checkpoint_revision": 3,
+    "source_head": "d1cef548412f959cefa4bc167f7f437d80d4617b"
+  },
   "accepted_checkpoint_revision": 3,
   "last_completed_research": "R2B",
   "last_verified_research_delivery": {
@@ -16,5 +24,5 @@
   "publication_state": "verified",
   "submitted_record": "runs/2026-12-18-r2b/",
   "start_commit": "c266604ecb59febeacab5a4c0b36f9f27996d942",
-  "note": "R2B confirmed at the review branch head and all ten manifest entries checked on 29 December. The continuation setup is administrative. No R3 experiment has started."
+  "note": "R3 started; accepted state remains R2B."
 }
