@@ -28,14 +28,15 @@ Check the live [discussion branch in PR #6](https://github.com/Pfpercy0214/ark-c
 
 ## Literature handoff
 
-**Last completed coverage through 24 December 2026, Chicago time.** Start the next review at that boundary and deduplicate overlapping announcements. The literature coordinator appends one dated row and updates this coverage line, the candidate test and its own checkpoint. Leave all research decisions to the research coordinator. An unprocessed lead is a prompt for review, never an automatic change to the model.
+**Last completed coverage through 31 December 2026, Chicago time.** Start the next review at that boundary and deduplicate overlapping announcements. The literature coordinator appends one dated row and updates this coverage line, the candidate test and its own checkpoint. Leave all research decisions to the research coordinator. An unprocessed lead is a prompt for review, never an automatic change to the model.
 
 | Covered interval | Record | Constraint to consider |
 | --- | --- | --- |
 | 10–17 Dec | [Three selections, partial reconstruction](literature/2026-12-17/README.md) | Test radial coverage and foreground controls before interpreting an apparent outer transition. One context citation remains unidentified. |
 | 17–24 Dec | [Original shortlist](literature/2026-12-24/ARK_Literature_2026-12-24.md) · [Import note](literature/2026-12-24/README.md) | Distinguish lensing, tracers and dynamics. Freeze the map to observable quantities before comparing datasets. |
+| 24–31 Dec | [Four-paper shortlist](literature/2026-12-31/README.md) · [Receipt](literature/2026-12-31/RECEIPT.json) · [Checksums](literature/2026-12-31/SHA256SUMS) | Plasma transport, mapped feedback interface, Gaia reference contamination and aperture dependence. IDs 2611.30001v1 (journal Dec 30), 2612.47303v1, 2612.42364v2, 2612.44676v1. |
 
-**Candidate test for research review.** Decide whether the proposed response makes a signed prediction for both lensing and orbital acceleration. Record a missing law as a limitation. The research checkpoint controls priority.
+**Candidate test for research review.** R3B priority unchanged: obtain independent enclosure radiance/view-factor maps and material boundary parameters before torque comparison. Defer galaxy comparisons until signed mapping and independent geometry; control pressure support and reference frames. Earlier lensing candidate remains in the Dec 24 record.
 
 ## Recovery and closeout
 

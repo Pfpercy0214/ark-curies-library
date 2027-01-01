@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "revision": 1,
-  "updated_date": "2026-12-29",
+  "revision": 2,
+  "updated_date": "2026-12-31",
   "owner": "Shortlist empirical physics papers",
   "timezone": "America/Chicago",
   "shared_index": "../RESEARCH_INDEX.md",
   "research_checkpoint_read_only": "../CHECKPOINT.json",
-  "last_completed_shortlist": "2026-12-24",
-  "last_covered_local_date": "2026-12-24",
+  "last_completed_shortlist": "2026-12-31",
+  "last_covered_local_date": "2026-12-31",
   "boundary_rule": "Include the boundary day for late announcements. Deduplicate by persistent identifier and version, tracking substantive revisions separately. Advance only after a completed reviewed scan. A failed or incomplete scan leaves a gap to cover.",
   "records": [
     {
@@ -38,6 +38,24 @@
         "2612.39270v1"
       ],
       "unresolved": "An unverified lead in the exclusions is outside the selected set."
+    },
+    {
+      "date": "2026-12-31",
+      "coverage_start": "2026-12-24",
+      "coverage_end": "2026-12-31",
+      "state": "completed_reviewed",
+      "record": "2026-12-31/README.md",
+      "receipt": "2026-12-31/RECEIPT.json",
+      "manifest": "2026-12-31/SHA256SUMS",
+      "run_key": "literature-2026-12-31-America-Chicago",
+      "papers": [
+        "2611.30001v1 (journal 2026-12-30)",
+        "2612.47303v1",
+        "2612.42364v2",
+        "2612.44676v1"
+      ],
+      "context": [],
+      "unresolved": "Older Dec 17 unidentified context and Dec 24 excluded lead remain; product-level archive and code access not established. No enclosure-law test."
     }
   ]
 }

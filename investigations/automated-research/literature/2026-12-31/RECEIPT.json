@@ -1,0 +1,17 @@
+{
+  "run_key": "literature-2026-12-31-America-Chicago",
+  "scheduled_occurrence": "2026-12-31T19:00:00-06:00",
+  "coverage_start": "2026-12-24",
+  "coverage_end": "2026-12-31",
+  "science_status": "completed bounded reviewed scan",
+  "source_revisions": {
+    "PR5": "0a4a0436f0684ab1e4b05c630fea7b2de689121a",
+    "PR6": "2d2fb4f76cdfc5942892ddf1e1edfba4a89a6e89",
+    "charter": "v1.1",
+    "research_state": "R3A reviewed; R3B next"
+  },
+  "papers": ["2611.30001v1 (journal 2026-12-30)", "2612.47303v1", "2612.42364v2", "2612.44676v1"],
+  "verification_limits": "Primary manuscripts and record dates checked; bounded search, no code execution or exact product downloads; older unresolved coverage gaps retained. Readback required before delivery is claimed.",
+  "publication_state": "prepared for guarded publication",
+  "recovery": "If either copy is not verified, reconcile by run key and hashes before retry; do not repeat completed scan or advance research checkpoint."
+}
