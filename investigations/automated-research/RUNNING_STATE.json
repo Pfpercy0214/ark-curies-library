@@ -1,7 +1,14 @@
 {
   "schema_version": 1,
-  "updated_date": "2026-12-30",
-  "active_run": null,
+  "updated_date": "2027-01-01",
+  "active_run": {
+    "run_key": "2027-01-01-r3b",
+    "scheduled_occurrence": "2027-01-01T19:00:00-06:00",
+    "actual_utc_start": "2027-01-02T01:39:36Z",
+    "stage": "exposure and geometry evidence audit",
+    "source_checkpoint_revision": 4,
+    "source_head": "883352b65a92ad2b69153623901671d08d024fee"
+  },
   "accepted_checkpoint_revision": 4,
   "last_completed_research": "R3A",
   "last_verified_research_delivery": {
@@ -13,7 +20,7 @@
     "verified_manifest_entries": 10
   },
   "unattended_github_write_verified": true,
-  "publication_state": "submitted",
+  "publication_state": "in_progress",
   "submitted_record": "runs/2026-12-30-r3/",
   "start_commit": "1d4556f9cfd314bec79438e9156d6bd44137d35a",
   "note": "R3A conditional sensitivity completed and reviewed; containing commit must be verified remotely. Actual empirical R3 remains open. Previous R2B verification retained."
