@@ -6,9 +6,9 @@
 
 ## Research handoff
 
-**Accepted through R3A (conditional prospective sensitivity) · Next R3B · Trial ends 31 January 2027.** [30 Dec R3A record](runs/2026-12-30-r3/README.md) · [review](runs/2026-12-30-r3/REVIEW.md) · [intake dispositions](runs/2026-12-30-r3/INTAKE.md). For the fixed illustrative R2B law a specified finite spherical enclosure and integrated source-reversal torque yield +4.3378% ideal 4 K/300 K contrast, zero 40 K or 77 K/300 K contrast, and an ideal uniform warm energy admixture threshold 0.0163147%. No independent wall coupling, response scale, actual exposure or torque series. R3B: obtain independently measured radiance/view factors, material and source geometry or explicitly document missing inputs; solve real nonuniform boundary and integrate torque before comparison, with one normalization and conventional controls. Previous R2B record remains linked below.
+**Accepted through R3B (reviewed exposure gate; empirical R3 open) · Next R3C · Trial ends 31 January 2027.** [1 Jan R3B record](runs/2027-01-01-r3b/README.md) · [review](runs/2027-01-01-r3b/REVIEW.md) · [intake](runs/2027-01-01-r3b/INTAKE.md). Source heads PR5 883352b65a92ad2b69153623901671d08d024fee and PR6 2d2fb4f76cdfc5942892ddf1e1edfba4a89a6e89. The documented 12.7 mm optical opening of Fleischer 2022 gives a direct-ray control: at chosen 63.5 mm, 5/295 K ideal bath, grey transmission 7.03% reaches arbitrary local saturation; ideal 5 and 7 micrometre passbands give u/s 0.163 and 1.097. Actual filter spectrum, material stiffness, full radiation map and same-apparatus paired gravity series missing. No actual torque solution or empirical bound. R3C: derive a spatial sensitivity kernel and test against finite-shell and localized perturbation controls, keeping actual R3 empirical gate open.
 
-The first resumed session reconciled both literature records and manual handoffs at 2d2fb4f76cdfc5942892ddf1e1edfba4a89a6e89; see [intake](runs/2026-12-30-r3/INTAKE.md). Dec 17 reconstruction gaps remain; galaxy coverage controls and Earth covariance/ordinary load corrections carry forward; lensing and astronomical tests deferred pending signed mapping and independent geometry. Literature cursor through Dec 24; manual cursor through PR #6 observed head. Both literature manifests and R2B manifest checked (13 entries). The next coordinator must update this section with the latest reviewed record, outstanding work, input revisions consulted, remaining uncertainty, one concrete next action and a link to the previous entry. Append each new run to the history.
+Dec 31 shortlist reviewed and dispositions recorded; literature intake through Dec 31, PR #6 unchanged. R3A record [here](runs/2026-12-30-r3/README.md); its 11 entries and Dec 31 literature's two entries verified. Preserve prior negative galaxy cutoff/proxy tests, correction-dependent Earth result, original Dec 17 reconstruction gap and Dec 24 unverified excluded lead. Direct task-history lookup unavailable; targeted private search found no missing research delivery. Defer galaxy, lensing, clock and relaxation fits until signed mapping and independent inputs.
 
 | Research step | Record | What carries forward |
 | --- | --- | --- |
@@ -18,6 +18,8 @@ The first resumed session reconciled both literature records and manual handoffs
 | R2B · 18 Dec | [Saturation and normalization](runs/2026-12-18-r2b/README.md) · [Review](runs/2026-12-18-r2b/REVIEW.md) · [Commit](https://github.com/Pfpercy0214/ark-curies-library/commit/5c0c90624401f502433106e6bf623a22c48e9c6a) | A plateau can hide a local force-shape change. Mixed exposure and cross-environment normalization remain unresolved. |
 
 | R3A · 30 Dec | [Enclosure sensitivity](runs/2026-12-30-r3/README.md) · [Review](runs/2026-12-30-r3/REVIEW.md) | Exact finite idealized interface and torque calculation; warm leakage can remove contrast. Actual R3 remains untested. |
+
+| R3B · 1 Jan 2027 | [Exposure gate](runs/2027-01-01-r3b/README.md) · [Review](runs/2027-01-01-r3b/REVIEW.md) | Measured aperture dimension and conditional spectral/solid-angle sensitivity; actual radiation map and torque missing. |
 
 ## Manual research handoffs
 

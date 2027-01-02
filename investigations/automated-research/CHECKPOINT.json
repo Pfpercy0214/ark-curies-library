@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "revision": 4,
-  "checkpoint_id": "ARK-automated-research-2026-12-30-r3a",
-  "updated_date": "2026-12-30",
-  "record_type": "reviewed_conditional_prospective_sensitivity",
-  "accepted_research_through": "R3A",
+  "revision": 5,
+  "checkpoint_id": "ARK-automated-research-2027-01-01-r3b",
+  "updated_date": "2027-01-01",
+  "record_type": "reviewed_exposure_gate_conditional_direct_ray_sensitivity",
+  "accepted_research_through": "R3B",
   "accepted_does_not_mean": "Empirical validation of ARK or acceptance of a proposed mechanism.",
-  "source_branch_head": "1d4556f9cfd314bec79438e9156d6bd44137d35a",
+  "source_branch_head": "e9000ee18bf4e0fde273c3160561d8258c41537f",
   "repository": "Pfpercy0214/ark-curies-library",
   "publication": {
     "owner_authorization_date": "2026-12-17",
@@ -65,6 +65,14 @@
       "record": "runs/2026-12-30-r3/README.md",
       "summary": "Finite spherical enclosure, external source pair and passive finite spherical test pair: exact multipole transmission and integrated source-reversal torque. Fixed illustrative R2B plateau gives +4.3378449% ideal 4K/300K contrast, zero 40K/77K vs 300K; 0.0163147% uniform warm energy admixture saturates at 4K. Primary 7/7, separate review 4/4.",
       "limitation": "No real apparatus exposure, independently measured wall coefficient, amplitude/scale or torque data; sensitivity only."
+    },
+    {
+      "id": "R3B",
+      "research_date": "2027-01-01",
+      "status": "bounded_exposure_gate_complete_actual_R3_underdetermined",
+      "record": "runs/2027-01-01-r3b/README.md",
+      "summary": "Documented optical aperture and shield dimensions; ideal direct-ray at 63.5 mm gives u/s=14.2184 unfiltered, grey transmission threshold 7.03%, ideal 5 vs 7 micrometre shortpass gives 0.163 vs 1.097. Independent spectral and solid-angle quadratures agree. No actual radiance map or torque fit.",
+      "limitation": "Synthetic single aperture, temperatures nominal, installed spectral/angular transmission unknown, no material coefficients or paired measurement; no empirical bound."
     }
   ],
   "carry_forward": [
@@ -79,17 +87,18 @@
     "The unsaturated square-root radiation response failed as a universal law under its stated assumptions; the infrared cross-galaxy comparison was unfavorable, the small bolometric comparison inconclusive, and resolved-light results sample-sensitive.",
     "M33's vertical radiation geometry is not fixed by in-plane data. Static curves do not determine relaxation times. Directional overlap requires an additional explicit response law.",
     "R2B: static negative-branch transformation div(f grad F)=alpha rho/A, g=-c^2 grad F; homogeneous bracketing theorem conditional; actual nonuniform apparatus needs boundary solution.",
-    "R3A: ideal 4 K bath may be nondiscriminating if small warm radiative admixture crosses arbitrary plateau; 77 K vs 300 K both plateau under fixed illustrative s. Need independently mapped u(x), material response and fixed geometry; use source-reversal torque with common normalization and controls. No empirical bound."
+    "R3A: ideal 4 K bath may be nondiscriminating if small warm radiative admixture crosses arbitrary plateau; 77 K vs 300 K both plateau under fixed illustrative s. Need independently mapped u(x), material response and fixed geometry; use source-reversal torque with common normalization and controls. No empirical bound.",
+    "R3B: independently documented 12.7 mm aperture and nominal 5 K shield do not identify actual u(x). Ideal direct-ray threshold depends on solid angle and broadband spectral transmission; local saturation is not global torque. No actual enclosure field or empirical bound. Preserve common normalization and radiation, thermal, pressure, material and geometry controls."
   ],
   "next_ready_question": {
-    "id": "R3B",
+    "id": "R3C",
     "status": "ready_not_started",
-    "question": "Can independently documented radiation and source geometry support an actual differential enclosure prediction, including finite apertures and wall emission?",
+    "question": "Can a spatial sensitivity kernel for the frozen scalar elliptic field map a localized, independently specified stiffness perturbation to a source-reversal torque, without assuming a volume-averaged radiation exposure?",
     "gates": [
-      "Seek paired same-apparatus source-modulated torque and measured radiance/geometry; if unavailable, identify needed measurement inputs",
-      "Keep frozen R2B example as sensitivity only; independently constrain material coefficients and response or state underdetermined",
-      "Solve nonuniform spatial field and integrated torque before accessing target; include pressure, thermal, optical, mass-energy and covariance controls",
-      "Do not treat bath temperature, aperture area or heat load as measured u(x)."
+      "Derive the first-order sensitivity from fixed PDE, source/test geometry and boundary conditions; no actual torque fit.",
+      "Validate the small-contrast limit against the R3A finite shell and an explicitly specified localized synthetic perturbation, with numerical or analytical convergence controls.",
+      "Keep response amplitude/scale and wall coefficients illustrative until independently constrained; actual R3 still requires measured u(x), geometry and paired observable/covariance.",
+      "Preserve signed mapping and conventional thermal, optical, pressure and mass-energy alternatives; no galaxy fit or relaxation-time inference."
     ]
   },
   "trial": {
@@ -163,11 +172,11 @@
       ]
     },
     "processed_through": {
-      "literature_local_date": "2026-12-24",
+      "literature_local_date": "2026-12-31",
       "manual_commit": "2d2fb4f76cdfc5942892ddf1e1edfba4a89a6e89"
     },
     "rule": "Before choosing a step, read the current PR #6 records, later relevant handoffs and each unprocessed literature entry. Record use, deferral or conflict and why, plus the files and revisions actually consulted. Only advance these cursors with a reviewed research commit. A null cursor means no intake yet.",
-    "latest_intake": "runs/2026-12-30-r3/INTAKE.md",
-    "intake_limitations": "Dec 17 shortlist partial reconstruction; unidentified context and unverified excluded leads not adopted; targeted private fallback search nonexhaustive."
+    "latest_intake": "runs/2027-01-01-r3b/INTAKE.md",
+    "intake_limitations": "Dec 17 shortlist partial reconstruction; unidentified context and unverified excluded leads not adopted; targeted private fallback search nonexhaustive.; Dec 31 shortlist read as intake, no primary manuscript replication; direct task history unavailable in Jan 1 run; targeted private recovery nonexhaustive."
   }
 }

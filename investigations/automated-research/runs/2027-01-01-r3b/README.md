@@ -1,0 +1,7 @@
+# R3B — Radiation exposure gate (1 January 2027)
+
+**Completed bounded evidence and conditional sensitivity audit. Actual apparatus prediction remains underdetermined.** The documented optical opening of a 2022 cryogenic torsion balance gives a useful geometric scale. The exposure at a point depends on spectral transmission and solid angle, not on aperture area or shield temperature alone. The installed filter's effective broadband transmission and spatial radiation map were not established. No measured torque was fitted and no empirical limit on ARK follows.
+
+For the inherited illustrative saturation scale, a single unfiltered 12.7 mm opening onto 295 K blackbody radiance in a 5 K ideal enclosure would exceed the local saturation threshold out to 0.2403 m on axis. At an illustrative axial distance of 63.5 mm the grey transmission threshold is 7.03%; a 5 micrometre ideal shortpass gives u/s = 0.163, a 7 micrometre one gives 1.097. These are conditional direct-ray controls, NOT properties of the installed KG2 filter or predicted torques. See [report](REPORT.md), [review](REVIEW.md), [intake](INTAKE.md), [sources](SOURCES.md), [specification](specification.json) and [outputs](results.json).
+
+Run with Node.js: node primary.mjs; node review.mjs. Both calculations were executed in separate JavaScript calls, then re-executed for assembly. Verify with sha256sum -c SHA256SUMS. Next: R3C, derive and verify a spatial sensitivity kernel for a measured nonuniform perturbation; preserve the empirical gate.

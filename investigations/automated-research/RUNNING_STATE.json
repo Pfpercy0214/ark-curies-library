@@ -1,27 +1,20 @@
 {
   "schema_version": 1,
   "updated_date": "2027-01-01",
-  "active_run": {
-    "run_key": "2027-01-01-r3b",
-    "scheduled_occurrence": "2027-01-01T19:00:00-06:00",
-    "actual_utc_start": "2027-01-02T01:39:36Z",
-    "stage": "exposure and geometry evidence audit",
-    "source_checkpoint_revision": 4,
-    "source_head": "883352b65a92ad2b69153623901671d08d024fee"
-  },
-  "accepted_checkpoint_revision": 4,
-  "last_completed_research": "R3A",
+  "active_run": null,
+  "accepted_checkpoint_revision": 5,
+  "last_completed_research": "R3B",
   "last_verified_research_delivery": {
-    "kind": "reviewed_conditional_R2B",
-    "date": "2026-12-18",
-    "commit": "5c0c90624401f502433106e6bf623a22c48e9c6a",
-    "path": "runs/2026-12-18-r2b/",
-    "verification_date": "2026-12-29",
-    "verified_manifest_entries": 10
+    "kind": "reviewed_R3A_sensitivity",
+    "date": "2026-12-30",
+    "commit": "0a4a0436f0684ab1e4b05c630fea7b2de689121a",
+    "path": "runs/2026-12-30-r3/",
+    "verification_date": "2027-01-01",
+    "verified_manifest_entries": 11
   },
   "unattended_github_write_verified": true,
-  "publication_state": "in_progress",
-  "submitted_record": "runs/2026-12-30-r3/",
-  "start_commit": "1d4556f9cfd314bec79438e9156d6bd44137d35a",
-  "note": "R3A conditional sensitivity completed and reviewed; containing commit must be verified remotely. Actual empirical R3 remains open. Previous R2B verification retained."
+  "publication_state": "submitted",
+  "submitted_record": "runs/2027-01-01-r3b/",
+  "start_commit": "e9000ee18bf4e0fde273c3160561d8258c41537f",
+  "note": "R3B bounded exposure gate completed and reviewed; actual R3 empirical test remains open. Containing commit requires remote verification."
 }

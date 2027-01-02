@@ -1,0 +1,39 @@
+{
+  "id": "R3B",
+  "mode": "bounded evidence/identifiability gate with synthetic direct-ray screen",
+  "model": "R3A frozen f(u)=1+(1/9)h(u/1e-9 J/m^3), h(x)=3x^2-2x^3 for 0<=x<=1, 1 above; prescribed positive f, negative branch, div(f grad Phi)=4pi G0 rho; unchanged warm normalization. No new torque fit.",
+  "constants": {
+    "c": 299792458,
+    "sigma": 5.670374419e-8,
+    "hc_over_k": 0.01438776877
+  },
+  "inputs": {
+    "source": "Fleischer et al. arXiv:2206.02890v2, sections II B/D, Fig 5",
+    "aperture_diameter_m": 0.0127,
+    "cold_shield_K": 5,
+    "warm_reference_K": 295,
+    "usable_cylinder_diameter_m": 0.127,
+    "usable_height_m": 0.375
+  },
+  "assumptions": {
+    "ray_model": "single planar circular opening with uniform diffuse blackbody incident radiance; axial point in far-field geometric optics; otherwise ideal cold blackbody radiance; filter is lossless-transmitting in passband and replaces blocked rays with cold blackbody emission; no reflections, no additional paths. Not actual apparatus.",
+    "axial_distances_m": [
+      0.03,
+      0.0635,
+      0.1,
+      0.1875,
+      0.25
+    ],
+    "ideal_shortpass_um": [
+      2.2,
+      5,
+      7,
+      10
+    ],
+    "beam_area_m2": 0.000001
+  },
+  "metric": "local u/s and grey transmission threshold for crossing plateau, not force or global torque",
+  "independence": "No target torque or G used; dimensions/temperatures from published apparatus, illustrative z and passbands and B,s not calibrated",
+  "gate": "Cannot compute actual differential torque unless independently characterized spatial spectral/angular radiation map, source/test mass geometry, matter coefficients, and paired source-modulated measurement with covariance available. Missing inputs remain missing.",
+  "checks": "full pass fraction 1, positivity and monotonicity, grey threshold substitution, aperture inverse, independent angular integral and Planck quadrature."
+}
