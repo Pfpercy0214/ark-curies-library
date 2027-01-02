@@ -1,0 +1,30 @@
+{
+  "record_type": "December17 re-execution of saved December16 compact transcriptions",
+  "primary": {
+    "solar_energy_density_at_1au_J_per_m3": 4.539140207456453e-06,
+    "D_J_per_m": 1.0158379230066858e+17,
+    "semilatus_rectum_m": 55460469129.304115,
+    "orbits_per_julian_century": 415.2030829042049,
+    "q_at_screen": 3.716759195883083e-11,
+    "U_at_screen_J_per_m3": 888572.6044836094,
+    "TSI_only_U_uncertainty_J_per_m3": 326.4890522059118,
+    "perihelion_fractional_suppression": 2.7012625235371696e-11,
+    "solar_energy_density_at_1au_over_U": 5.10835038639792e-12,
+    "added_density_for_10percent_suppression_J_per_m3": 208430.610928254,
+    "suppression_for_illustrative_1e_minus9_J_per_m3": 5.627002199674755e-16,
+    "analytic_precession_mas_per_century": -9.999999999999998,
+    "numerical_precession_4096_mas_per_century": -9.999999999424801,
+    "numerical_precession_2048_mas_per_century": -9.999999999424801,
+    "wrong_control_100q_precession_mas_per_century": -999.9999942480476
+  },
+  "decimal_review": {
+    "q_at_screen": "3.71675919588308363120135878520546556138616371333688239916851E-11",
+    "U_at_screen_J_per_m3": "888572.604483609312833464182495239627949445776629871788243406",
+    "perihelion_fractional_suppression": "2.7012625235371705069940274094912427066058298105543E-11"
+  },
+  "assertions_in_extracted_code": {
+    "primary_transcription.py": 5,
+    "review_transcription.py": 2
+  },
+  "scope": "Conditional screening only; no new observational data, ephemeris refit or recovered original frozen file bytes."
+}

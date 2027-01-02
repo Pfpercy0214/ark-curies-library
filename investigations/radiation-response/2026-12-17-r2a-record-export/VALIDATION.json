@@ -1,0 +1,26 @@
+{
+  "checked_utc": "2026-12-17T06:24:06.706842+00:00",
+  "gates": [
+    {
+      "command": [
+        "python3",
+        "scripts/check_archive.py"
+      ],
+      "exit_code": 0,
+      "stdout": "Archive verified: 29 registered files, exact hashes and sizes.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/lint_library.py"
+      ],
+      "exit_code": 0,
+      "stdout": "Markdown local link check passed (non-raw files).\n",
+      "stderr": ""
+    }
+  ],
+  "all_repository_gates_passed": true,
+  "raw_or_prior_R1_changes": [],
+  "integrity_note": "SHA256SUMS covers fixed package files except itself, the ZIP and its checksum sidecar. Source-block and code extraction verification are in EXPORT_REVIEW.md. New execution records are separate from the original reported execution."
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "file": "primary_transcription.py",
+    "script_sha256": "4cb81175b0af920c02a91e7045c3d3b4e9dae5e52ec6295b89bb6b14c11e4313",
+    "started_utc": "2026-12-17T06:21:15.517024+00:00",
+    "completed_utc": "2026-12-17T06:21:15.541428+00:00",
+    "elapsed_seconds": 0.023922224999978425,
+    "exit_code": 0,
+    "python": "3.12.16",
+    "command": [
+      "python3",
+      "primary_transcription.py"
+    ],
+    "stdout": "primary_transcription.stdout.txt",
+    "stderr": "primary_transcription.stderr.txt",
+    "scope": "New execution of the saved compact transcription; original December16 file bytes unavailable."
+  },
+  {
+    "file": "review_transcription.py",
+    "script_sha256": "c4e523c07bad820dd9780f083dafdf0d685d629c0f37bbf7f4b3a3d73e65e5f0",
+    "started_utc": "2026-12-17T06:21:15.541727+00:00",
+    "completed_utc": "2026-12-17T06:21:15.581091+00:00",
+    "elapsed_seconds": 0.03865165600001319,
+    "exit_code": 0,
+    "python": "3.12.16",
+    "command": [
+      "python3",
+      "review_transcription.py"
+    ],
+    "stdout": "review_transcription.stdout.txt",
+    "stderr": "review_transcription.stderr.txt",
+    "scope": "New execution of the saved compact transcription; original December16 file bytes unavailable."
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "run_key": "2027-01-01-r3b",
+  "scheduled_occurrence": "2027-01-01T19:00:00-06:00",
+  "actual_utc_start": "2027-01-02T01:39:36Z",
+  "source_checkpoint_revision": 4,
+  "source_revisions": {
+    "PR5": "883352b65a92ad2b69153623901671d08d024fee",
+    "PR6": "2d2fb4f76cdfc5942892ddf1e1edfba4a89a6e89",
+    "literature_revision": 2
+  },
+  "observed_parent_commit": "e9000ee18bf4e0fde273c3160561d8258c41537f",
+  "science_status": "completed reviewed bounded evidence gate and synthetic local sensitivity; actual R3 open",
+  "execution": "standalone primary JavaScript, separate review quadrature call, both re-executed during assembly",
+  "checks": {
+    "primary": "5/5",
+    "review": "4/4",
+    "prior_manifests": "13/13"
+  },
+  "publication_state": "submitted pending guarded ref and readback",
+  "recovery": "Direct automation history get unavailable; targeted private lookup and remote tree found no newer pending research. No private fallback needed if verified GitHub delivery succeeds."
+}

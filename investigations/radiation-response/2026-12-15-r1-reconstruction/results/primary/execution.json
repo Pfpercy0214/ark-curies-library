@@ -1,0 +1,20 @@
+{
+  "run_id": "R1-reconstruction-primary-2026-12-15-v1",
+  "reconstruction": true,
+  "started_utc": "2026-12-15T12:46:51.147473+00:00",
+  "completed_utc": "2026-12-15T12:46:51.355619+00:00",
+  "elapsed_seconds": 0.20814181899959294,
+  "grid_evaluations": 324,
+  "formulations": 12,
+  "checks_passed": 55,
+  "checks_total": 55,
+  "max_field_relative_error": 3.252606517456514e-15,
+  "max_flux_relative_error": 1.966307394685174e-09,
+  "max_force_relative_error": 1.966306977670699e-09,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "specification_sha256": "2e054612ab2a7c517671686e9876ba0671802985f05ee9db8b7b0a1ac40218ed",
+  "script_sha256": "02648fd76e99e276605f3638df2eeaa27d189a888c4df57bbb380b0ea43cbf56",
+  "interpretation": "Synthetic mathematical and numerical checks only. No independent empirical validation. Original missing run counts are not reused."
+}

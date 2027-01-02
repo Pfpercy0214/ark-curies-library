@@ -1,0 +1,29 @@
+{
+  "mode": "conditional derivation and known-target feasibility screen; no fit",
+  "model": "R2B-compact-plateau-v1",
+  "law": "kappa=A*abs(theta)*f(u), f=1+B*h(u/s), h=3x^2-2x^3 for 0<=x<1, h=1 for x>=1",
+  "B": 0.1111111111111111,
+  "s_J_m3": 1e-9,
+  "selection": "synthetic counterexample fixed to 10% homogeneous suppression, scale illustrative not independently derived; not an empirical candidate fit",
+  "u_background": 0,
+  "TSI": 1360.8,
+  "c": 299792458,
+  "AU": 149597870700,
+  "a_AU": 0.38709927,
+  "e": 0.20563593,
+  "rad_constant": 7.565733250033929e-16,
+  "temperatures_K": [
+    4,
+    300
+  ],
+  "screen_ppm": 1000,
+  "screen_reason": "deliberate gross contrast tolerance, not statistical bound; only if uniform baths and comparable calibrated G",
+  "source_values": {
+    "cold": 6.67433,
+    "cold_u": 0.00013,
+    "warm1": 6.674184,
+    "warm2": 6.674484,
+    "warm1_ppm": 11.64,
+    "warm2_ppm": 11.61
+  }
+}

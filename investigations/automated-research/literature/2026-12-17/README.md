@@ -1,0 +1,15 @@
+# 17 December 2026 · Empirical physics shortlist
+
+**Partial reconstruction made 29 December 2026.** Coverage reported for 10–17 December, Chicago time. The scheduled session completed. The original Markdown was generated but the private archive upload failed and its temporary copy was unavailable. The following is a new record of the identifiable work. The three selections, one background paper and the follow-up question were recovered from prior session history. Primary references were checked again on 29 December. No new observations or calculations were made.
+
+## Recovered selections
+
+1. **T. Yasin, G. A. Mamon and E. Vitral** · [A dark matter halo in NGC 6397? The role of tides and stellar distances](https://arxiv.org/abs/2612.27219v1) · 16 December. Stellar distances along the line of sight, proper-motion covariance, radial coverage and escaping stars can alter a halo inference. The authors’ intermediate radial samples disfavor a halo. Tidal simulations also produce a rise at the edge. Vary the sampling boundary and retain the same interior tracers before attributing a change to confinement.
+2. **S. Khoperskov et al.** · [A joint dynamical solution for the Galactic potential, bar pattern speed and solar parameters from Gaia DR4](https://arxiv.org/abs/2612.26826v1) · 16 December. A barred orbit model gives a circular speed of 236.8 ± 2.1 km/s and an enclosed mass of (2.29 ± 0.10) × 10¹¹ solar masses within 20 kpc. The quoted statistical ranges are conditional on the dynamical analysis. Two bar solutions remain viable. Independently audit which outer tracers actually constrain the radial slope.
+3. **A. Schneider et al.** · [Redshift dependence of baryonic feedback from kinematic Sunyaev–Zel’dovich profiles and X-ray gas fractions](https://arxiv.org/abs/2612.22829v1) · 14 December. The two probes constrain gas redistribution through a shared model. The inferred matter-power reduction rises from around 1% near 0.3 h/Mpc to about 20% near 5 h/Mpc. Treat baryonic redistribution as a competing explanation before inferring an extra environmental effect.
+
+## Context and handoff
+
+The earlier [Kumar, Enzi and Bacon study](https://arxiv.org/abs/2612.13955) gave a matching radius near 17.42 kpc and a Keplerian exterior under its own assumptions. The proposed follow-up was to check the Gaia DR4 data coverage beyond the matching radius before testing that fixed exterior. Check for common input data and avoid treating a reconstructed mass profile as an independent gravity measurement. A wide-binary discussion also appeared in the earlier run. Its exact citation could not be recovered and no quantitative result is carried forward from it.
+
+**Recovery review.** Cross-checked the three main titles, dates and topics against arXiv records. The additional context case is older than the search window. No original wording, frozen data, review log or file checksum is claimed here. If the original becomes available, preserve it as a separate linked record. Use these identifiers for deduplication only. The [research checkpoint](../../CHECKPOINT.json) controls experiment order.

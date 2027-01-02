@@ -1,0 +1,11 @@
+{
+  "attempt": 1,
+  "started_utc": "2026-12-15T12:46:19.875241+00:00",
+  "finished_utc": "2026-12-15T12:46:20.003067+00:00",
+  "elapsed_seconds": 0.12788501900013216,
+  "exit_code": 1,
+  "command": [
+    "python3",
+    "verify_mpmath.py"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "rows": [
+    {
+      "l": 1,
+      "b": 0.03448275460673549,
+      "d": 1.0344827546067354,
+      "value_jump": 0,
+      "flux_jump": 0,
+      "homogeneous_gain": 1.1111110972191958,
+      "independent_agreement": true
+    },
+    {
+      "l": 2,
+      "b": 0.04166666178279016,
+      "d": 1.04166666178279,
+      "value_jump": 0,
+      "flux_jump": 0,
+      "homogeneous_gain": 1.1111110972191958,
+      "independent_agreement": true
+    },
+    {
+      "l": 3,
+      "b": 0.04477611413897347,
+      "d": 1.0447761141389735,
+      "value_jump": 0,
+      "flux_jump": 0,
+      "homogeneous_gain": 1.1111110972191958,
+      "independent_agreement": true
+    }
+  ],
+  "checks": true,
+  "observed_difference_ppm": 44.949315152198466,
+  "approx_combined_u_ppm": [
+    22.6906789293176,
+    22.67530397311969
+  ],
+  "nist_landing_page_relative_u_ppm": 29.96856297743667,
+  "nist_journal_relative_u_ppm": 56.938477974548505
+}

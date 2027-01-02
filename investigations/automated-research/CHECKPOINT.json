@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "revision": 5,
+  "checkpoint_id": "ARK-automated-research-2027-01-01-r3b",
+  "updated_date": "2027-01-01",
+  "record_type": "reviewed_exposure_gate_conditional_direct_ray_sensitivity",
+  "accepted_research_through": "R3B",
+  "accepted_does_not_mean": "Empirical validation of ARK or acceptance of a proposed mechanism.",
+  "source_branch_head": "e9000ee18bf4e0fde273c3160561d8258c41537f",
+  "repository": "Pfpercy0214/ark-curies-library",
+  "publication": {
+    "owner_authorization_date": "2026-12-17",
+    "visibility": "public",
+    "branch": "research/radiation-r1-reconstruction-20261215",
+    "path_prefix": "investigations/automated-research/",
+    "review_pull_request": "https://github.com/Pfpercy0214/ark-curies-library/pull/5",
+    "routine_reviewed_uploads_authorized": true,
+    "routine_run_status_markers_authorized": true,
+    "merge_authorized": false,
+    "access_settings_changed": false,
+    "delivery_verification": "Confirm branch inclusion and read back the committed artifacts before claiming delivery.",
+    "shared_index": "RESEARCH_INDEX.md",
+    "literature_authorization_date": "2026-12-29"
+  },
+  "completed": [
+    {
+      "id": "R0",
+      "research_date": "2026-12-14",
+      "status": "computational_reproduction_complete",
+      "continuity_record": "../radiation-response/2026-12-15-r1-reconstruction/CHECKPOINT.json",
+      "summary": "Original radiation archive reproduced: 53 manifest hashes, 28 CSVs and two figures matched; pipeline exited successfully.",
+      "limitation": "Computational reproduction, not independent empirical confirmation. No rerun was performed for this setup."
+    },
+    {
+      "id": "R1",
+      "reconstruction_date": "2026-12-15",
+      "status": "conditional_audit_reconstructed_executed_and_reviewed",
+      "checkpoint": "../radiation-response/2026-12-15-r1-reconstruction/CHECKPOINT.json",
+      "pinned_commit": "8c3d864d269d73cc82c6999e46643254223089bf",
+      "archive_sha256": "17b369c196691a7305543c83008ef34f81d12b62136b730164592f8a0ff68c96",
+      "limitation": "A new dated reconstruction, not recovery of the unavailable original December 14 files."
+    },
+    {
+      "id": "R2A",
+      "research_date": "2026-12-16",
+      "export_date": "2026-12-17",
+      "status": "conditional_screen_complete_saved_record_exported",
+      "checkpoint": "../radiation-response/2026-12-17-r2a-record-export/CHECKPOINT.json",
+      "pinned_commit": "36e07f71b4d3a9a7a92ecd82d39949231b14e7f2",
+      "archive_sha256": "fb7641478c656484d75636530848ebc10f3f37d8b1b0dcf92b27e0a102604816",
+      "limitation": "Preserved text and exact compact-code transcriptions with a new rerun; the original frozen archive was not recovered."
+    },
+    {
+      "id": "R2B",
+      "research_date": "2026-12-18",
+      "status": "conditional_derivation_complete_empirical_bound_underdetermined",
+      "record": "runs/2026-12-18-r2b/README.md",
+      "summary": "Plateau can hide local shape deviations; uniform normalization contrast remains; ideal spherical inclusion transfers multipole l by (2l+1)fw/(l fc+(l+1)fw). Cryogenic G measurement not uniform bath.",
+      "limitation": "Synthetic B and s; no independently calibrated response or actual exposure geometry, no fit or empirical bound."
+    },
+    {
+      "id": "R3A",
+      "research_date": "2026-12-30",
+      "status": "conditional_prospective_sensitivity_complete_empirical_R3_open",
+      "record": "runs/2026-12-30-r3/README.md",
+      "summary": "Finite spherical enclosure, external source pair and passive finite spherical test pair: exact multipole transmission and integrated source-reversal torque. Fixed illustrative R2B plateau gives +4.3378449% ideal 4K/300K contrast, zero 40K/77K vs 300K; 0.0163147% uniform warm energy admixture saturates at 4K. Primary 7/7, separate review 4/4.",
+      "limitation": "No real apparatus exposure, independently measured wall coefficient, amplitude/scale or torque data; sensitivity only."
+    },
+    {
+      "id": "R3B",
+      "research_date": "2027-01-01",
+      "status": "bounded_exposure_gate_complete_actual_R3_underdetermined",
+      "record": "runs/2027-01-01-r3b/README.md",
+      "summary": "Documented optical aperture and shield dimensions; ideal direct-ray at 63.5 mm gives u/s=14.2184 unfiltered, grey transmission threshold 7.03%, ideal 5 vs 7 micrometre shortpass gives 0.163 vs 1.097. Independent spectral and solid-angle quadratures agree. No actual radiance map or torque fit.",
+      "limitation": "Synthetic single aperture, temperatures nominal, installed spectral/angular transmission unknown, no material coefficients or paired measurement; no empirical bound."
+    }
+  ],
+  "carry_forward": [
+    "Use the Appendix C / December 12 bare squared-field acceleration mapping explicitly; Section 10's additional stiffness factor is a different prescription.",
+    "R1's positive-floor, zero-field result is an O(r^-3) exterior envelope, not an arbitrary local monotonic-slope theorem.",
+    "Proportional stiffness matches the static Newtonian equation with supplied normalization; this does not derive G, and the negative field background remains unidentifiable from static force alone.",
+    "Changing that field background does not repair the multiplicative unsaturated radiation response. Disk response is nonlocal, not a pointwise spherical multiplier.",
+    "R2A used f(u)=sqrt(1+u/u_star), u_star>0: a low-density regularization, not high-density saturation.",
+    "Its normalized spherical force is g=-GM/r^2/sqrt(1+D/(U*r^2)), U=u_star+u_b, with weak-branch apsidal shift -pi*D/(U*p^2) per orbit.",
+    "A chosen 10 mas/Julian-century sensitivity allowance gave U approximately >=8.89e5 J/m^3 and perihelion suppression approximately <=2.70e-11. This is not a statistical confidence bound; only U is constrained.",
+    "R2A did not perform an ephemeris refit, covariance analysis, relativistic completion, exact perturbed-orbit integration or strong-branch exclusion.",
+    "The unsaturated square-root radiation response failed as a universal law under its stated assumptions; the infrared cross-galaxy comparison was unfavorable, the small bolometric comparison inconclusive, and resolved-light results sample-sensitive.",
+    "M33's vertical radiation geometry is not fixed by in-plane data. Static curves do not determine relaxation times. Directional overlap requires an additional explicit response law.",
+    "R2B: static negative-branch transformation div(f grad F)=alpha rho/A, g=-c^2 grad F; homogeneous bracketing theorem conditional; actual nonuniform apparatus needs boundary solution.",
+    "R3A: ideal 4 K bath may be nondiscriminating if small warm radiative admixture crosses arbitrary plateau; 77 K vs 300 K both plateau under fixed illustrative s. Need independently mapped u(x), material response and fixed geometry; use source-reversal torque with common normalization and controls. No empirical bound.",
+    "R3B: independently documented 12.7 mm aperture and nominal 5 K shield do not identify actual u(x). Ideal direct-ray threshold depends on solid angle and broadband spectral transmission; local saturation is not global torque. No actual enclosure field or empirical bound. Preserve common normalization and radiation, thermal, pressure, material and geometry controls."
+  ],
+  "next_ready_question": {
+    "id": "R3C",
+    "status": "ready_not_started",
+    "question": "Can a spatial sensitivity kernel for the frozen scalar elliptic field map a localized, independently specified stiffness perturbation to a source-reversal torque, without assuming a volume-averaged radiation exposure?",
+    "gates": [
+      "Derive the first-order sensitivity from fixed PDE, source/test geometry and boundary conditions; no actual torque fit.",
+      "Validate the small-contrast limit against the R3A finite shell and an explicitly specified localized synthetic perturbation, with numerical or analytical convergence controls.",
+      "Keep response amplitude/scale and wall coefficients illustrative until independently constrained; actual R3 still requires measured u(x), geometry and paired observable/covariance.",
+      "Preserve signed mapping and conventional thermal, optical, pressure and mass-energy alternatives; no galaxy fit or relaxation-time inference."
+    ]
+  },
+  "trial": {
+    "timezone": "America/Chicago",
+    "owner_extension_date": "2026-12-28",
+    "planned_dates": [
+      "2026-12-30",
+      "2027-01-01",
+      "2027-01-04",
+      "2027-01-06",
+      "2027-01-08",
+      "2027-01-11",
+      "2027-01-13",
+      "2027-01-15",
+      "2027-01-18",
+      "2027-01-20",
+      "2027-01-22",
+      "2027-01-25",
+      "2027-01-27",
+      "2027-01-29"
+    ],
+    "local_time": "19:00",
+    "timing": "Existing flexible schedule, Monday, Wednesday and Friday",
+    "last_planned_session": "2027-01-29",
+    "authorized_through_local_date": "2027-01-31",
+    "final_session_action": "Synthesize R0 through the latest reviewed research, the disposition of new literature and manual work, remaining uncertainties and backup gaps. Leave one ready experiment. Do not self-extend.",
+    "automatic_extension_authorized": false,
+    "setup_is_additional_research_session": false,
+    "status": "scheduled",
+    "scope": "Research only. The weekly literature task continues separately."
+  },
+  "state_rules": {
+    "accepted_state": "This GitHub checkpoint and valid later reviewed records are authoritative for continuation; do not roll back to the older R0-only Library checkpoint.",
+    "active_attempt": "RUNNING_STATE.json is separate attempt metadata and cannot prove scientific completion.",
+    "history": "Preserve historical private-only wording; owner authorization on December 17 supersedes it only for this publication scope.",
+    "fallback": "If GitHub is blocked, verify a complete authorized private save and report the exact incomplete delivery stage.",
+    "trial": "The explicit December extension replaces the prior three-session limit for this trial. The earlier record remains historical.",
+    "ownership": "Only the research coordinator may update this file. Literature updates its own checkpoint. Both tasks reconcile the shared index at the current head before publication.",
+    "recovery": "Carry failed deliveries forward. Reconcile verified private work or orphaned records before any rerun. Preserve conflicts without overwriting."
+  },
+  "trial_history": [
+    {
+      "timezone": "America/Chicago",
+      "planned_dates": [
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-18"
+      ],
+      "local_time": "19:00",
+      "timing": "approximately; existing flexible schedule",
+      "last_planned_session": "2026-12-18",
+      "final_session_action": "Synthesize completed R0, reconstructed R1, R2A and any new work; leave one ready experiment.",
+      "automatic_extension_authorized": false,
+      "setup_is_additional_research_session": false,
+      "status": "completed_no_extension"
+    }
+  ],
+  "context": {
+    "index": "RESEARCH_INDEX.md",
+    "literature_checkpoint": "literature/CHECKPOINT.json",
+    "manual_baseline": {
+      "pull_request": 6,
+      "head_at_setup": "2d2fb4f76cdfc5942892ddf1e1edfba4a89a6e89",
+      "paths": [
+        "sessions/2026-12-23-galaxy-boundaries.md",
+        "investigations/galaxy-boundaries/2026-12-23/README.md",
+        "investigations/galaxy-boundaries/2026-12-23/research-note.md",
+        "sessions/2026-12-24-earth-atmosphere.md",
+        "investigations/earth-atmosphere/2026-12-24/README.md",
+        "investigations/earth-atmosphere/2026-12-24/research-note.md"
+      ]
+    },
+    "processed_through": {
+      "literature_local_date": "2026-12-31",
+      "manual_commit": "2d2fb4f76cdfc5942892ddf1e1edfba4a89a6e89"
+    },
+    "rule": "Before choosing a step, read the current PR #6 records, later relevant handoffs and each unprocessed literature entry. Record use, deferral or conflict and why, plus the files and revisions actually consulted. Only advance these cursors with a reviewed research commit. A null cursor means no intake yet.",
+    "latest_intake": "runs/2027-01-01-r3b/INTAKE.md",
+    "intake_limitations": "Dec 17 shortlist partial reconstruction; unidentified context and unverified excluded leads not adopted; targeted private fallback search nonexhaustive.; Dec 31 shortlist read as intake, no primary manuscript replication; direct task history unavailable in Jan 1 run; targeted private recovery nonexhaustive."
+  }
+}

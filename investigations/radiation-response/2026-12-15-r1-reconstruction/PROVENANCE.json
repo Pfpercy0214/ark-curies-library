@@ -1,0 +1,36 @@
+{
+  "record_type": "new reconstruction; not recovered original execution artifacts",
+  "prepared_date": "2026-12-15",
+  "original_session_date": "2026-12-14",
+  "original_artifact_status": "Unavailable in the accessible workspace and saved-file records; owner reported missing download. The historical summary survives, but original code and numerical output are not certified.",
+  "source_repository_base": "2db757753005e6ac66c55797890b2960bffe9307",
+  "sources_actually_inspected": [
+    {
+      "path": "raw/papers/paper-025-disciplined-containment-conv-01.md",
+      "commit": "2db757753005e6ac66c55797890b2960bffe9307",
+      "url": "https://github.com/Pfpercy0214/ark-curies-library/blob/2db757753005e6ac66c55797890b2960bffe9307/raw/papers/paper-025-disciplined-containment-conv-01.md",
+      "sha256": "1df23477e459905b539ae491573bf584f901e623550452961470425dcfc547f7",
+      "scope_read": "Appendix C.3-C.6 selected; Section 10.3-10.5 inspected to distinguish its extra force factor."
+    },
+    {
+      "path": "raw/epistemics/ARK_Epistemic_Charter_v1.1.md",
+      "commit": "2db757753005e6ac66c55797890b2960bffe9307",
+      "url": "https://github.com/Pfpercy0214/ark-curies-library/blob/2db757753005e6ac66c55797890b2960bffe9307/raw/epistemics/ARK_Epistemic_Charter_v1.1.md",
+      "sha256": "27f54bb4a9f01e9280605b51dc5f283d520e8397ecf3746652a2f2e94b2f621b",
+      "scope_read": "Relevant methodological sections, including 6-7 and Appendix A."
+    }
+  ],
+  "earlier_radiation_archive": {
+    "name": "ARK_Radiation_Analysis.zip",
+    "date": "2026-12-12",
+    "sha256": "22d961ef9ff9c3adb7cab9e69ab13059804113470eabd0688093019f63465eef",
+    "readme_sha256": "597ac0cc09dd1d2814d586964e7b1bfcbdd63a422ec8a0920da1b0bfc49dd6cb",
+    "scope_read": "From the field to the observable; Boundary and domain; context and provenance. R1 does not copy the third-party datasets or make a new galaxy fit."
+  },
+  "new_inputs": "Synthetic, explicitly normalized masses, radii, constitutive cases and boundaries declared in specification.json and independent_review/test_spec.json.",
+  "external_empirical_sources_newly_retrieved": "None for this conditional equation reconstruction. No new observational claim is made.",
+  "historical_run_metrics_adopted": false,
+  "independent_review_meaning": "Separate AI analytical/code review and separately implemented numerical calculation of the same stated model; not independent experimental evidence or external peer review.",
+  "rights": "LICENSE.md",
+  "unchanged_material": "All existing raw sources and their manifest are unchanged."
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "updated_date": "2027-01-01",
+  "active_run": null,
+  "accepted_checkpoint_revision": 5,
+  "last_completed_research": "R3B",
+  "last_verified_research_delivery": {
+    "kind": "reviewed_R3A_sensitivity",
+    "date": "2026-12-30",
+    "commit": "0a4a0436f0684ab1e4b05c630fea7b2de689121a",
+    "path": "runs/2026-12-30-r3/",
+    "verification_date": "2027-01-01",
+    "verified_manifest_entries": 11
+  },
+  "unattended_github_write_verified": true,
+  "publication_state": "submitted",
+  "submitted_record": "runs/2027-01-01-r3b/",
+  "start_commit": "e9000ee18bf4e0fde273c3160561d8258c41537f",
+  "note": "R3B bounded exposure gate completed and reviewed; actual R3 empirical test remains open. Containing commit requires remote verification."
+}
